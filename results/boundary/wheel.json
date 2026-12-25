@@ -1,7 +1,7 @@
 {
   "file": "senlin_tokenizer-0.3.0-py3-none-any.whl",
-  "sha256": "7e328b5b87ef4706177d40f40f1f954ad3a03e25759738aaa5ea3d494adbe7d1",
-  "bytes": 1113973,
+  "sha256": "75ec132e02a8fb1cc23ced4c66123468b5e83b1b9bddd2ac2508a374b4ca5e07",
+  "bytes": 1113724,
   "assets": [
     "senlin_tokenizer/__init__.py",
     "senlin_tokenizer/__main__.py",
