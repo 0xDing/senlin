@@ -1,0 +1,1410 @@
+{
+  "documents": {
+    "budget": 3770,
+    "legacy": 2492,
+    "wiki": 2992
+  },
+  "hashes": {
+    "budget": "bf76f082acfd02263f85c57aee3aaec11ab413bdd70cac602dd7c216904ca51c",
+    "legacy": "bd625dd4b83512329e2b1183a51e25257fae1b87db9ffb454aae29b0f5253d59",
+    "script": "3e3c6cdce55c0e5dc88dbff45d60d0b0c0eb890ea63fd5130972909e28cee1a8",
+    "test": "d776b0c545b695a7d334e25a79733372eba23c5c640bb594249ef7776224fcd8",
+    "wiki": "3b3bc916b3888ef15a7fd2abef40ebff0a953fe6d14bcabfdfc702f8c2b2418a",
+    "words": "92e7beb0da29b3d29406d3da7621470e11a3b5c016a8ac38d25308dc2e7322d4"
+  },
+  "limits": "Short common strings can match by chance. A hit does not establish contamination. Substrings shorter than the full query, paraphrases and upstream sources outside the local training files are not assessed.",
+  "method": "NFKC then casefold then split and join whitespace with one ASCII space. Check each entire normalized test string as a literal substring in each individual normalized training document, regardless of language. Count matching documents per training source, never crossing document boundaries. exclude_groups contains the aligned source:integer prefix, or the UD sentence ID. No original panel is modified.",
+  "panels": {
+    "massive": {
+      "by_source": {
+        "budget": 72,
+        "legacy": 72,
+        "wiki": 123
+      },
+      "exclude_groups": [
+        "massive:10286",
+        "massive:10302",
+        "massive:10357",
+        "massive:11438",
+        "massive:12263",
+        "massive:12736",
+        "massive:12817",
+        "massive:16593",
+        "massive:17015",
+        "massive:2093",
+        "massive:2451",
+        "massive:3178",
+        "massive:3193",
+        "massive:3595",
+        "massive:3741",
+        "massive:4452",
+        "massive:46",
+        "massive:512",
+        "massive:6061",
+        "massive:6371",
+        "massive:6448",
+        "massive:6575",
+        "massive:8345",
+        "massive:8681",
+        "massive:9601",
+        "massive:9760"
+      ],
+      "hit_ids": [
+        "massive:10286:zh-TW",
+        "massive:10302:sw",
+        "massive:10357:ar",
+        "massive:10357:en",
+        "massive:10357:fa",
+        "massive:10357:sw",
+        "massive:10357:th",
+        "massive:10357:zh",
+        "massive:10357:zh-TW",
+        "massive:11438:zh-TW",
+        "massive:12263:af",
+        "massive:12263:az",
+        "massive:12263:bn",
+        "massive:12263:ca",
+        "massive:12263:de",
+        "massive:12263:el",
+        "massive:12263:en",
+        "massive:12263:es",
+        "massive:12263:fa",
+        "massive:12263:fi",
+        "massive:12263:fr",
+        "massive:12263:he",
+        "massive:12263:hi",
+        "massive:12263:hu",
+        "massive:12263:id",
+        "massive:12263:it",
+        "massive:12263:jv",
+        "massive:12263:ko",
+        "massive:12263:ml",
+        "massive:12263:ms",
+        "massive:12263:nl",
+        "massive:12263:pl",
+        "massive:12263:ro",
+        "massive:12263:sv",
+        "massive:12263:sw",
+        "massive:12263:ta",
+        "massive:12263:te",
+        "massive:12263:th",
+        "massive:12263:tl",
+        "massive:12263:tr",
+        "massive:12263:ur",
+        "massive:12263:vi",
+        "massive:12263:zh",
+        "massive:12263:zh-TW",
+        "massive:12736:de",
+        "massive:12736:en",
+        "massive:12736:ja",
+        "massive:12736:vi",
+        "massive:12736:zh",
+        "massive:12736:zh-TW",
+        "massive:12817:zh-TW",
+        "massive:16593:zh-TW",
+        "massive:17015:pl",
+        "massive:2093:ar",
+        "massive:2451:ar",
+        "massive:2451:en",
+        "massive:2451:hi",
+        "massive:2451:it",
+        "massive:2451:ja",
+        "massive:2451:sw",
+        "massive:2451:tr",
+        "massive:2451:zh",
+        "massive:2451:zh-TW",
+        "massive:3178:ar",
+        "massive:3193:ur",
+        "massive:3595:bn",
+        "massive:3595:de",
+        "massive:3595:el",
+        "massive:3595:en",
+        "massive:3595:he",
+        "massive:3595:pl",
+        "massive:3595:ur",
+        "massive:3595:zh",
+        "massive:3741:sw",
+        "massive:4452:en",
+        "massive:4452:zh",
+        "massive:4452:zh-TW",
+        "massive:46:es",
+        "massive:46:th",
+        "massive:512:sw",
+        "massive:512:zh",
+        "massive:6061:zh",
+        "massive:6061:zh-TW",
+        "massive:6371:ar",
+        "massive:6371:en",
+        "massive:6371:he",
+        "massive:6371:is",
+        "massive:6371:ro",
+        "massive:6371:sv",
+        "massive:6371:sw",
+        "massive:6371:vi",
+        "massive:6371:zh",
+        "massive:6448:bn",
+        "massive:6448:ca",
+        "massive:6448:cy",
+        "massive:6448:de",
+        "massive:6448:en",
+        "massive:6448:es",
+        "massive:6448:fr",
+        "massive:6448:hu",
+        "massive:6448:id",
+        "massive:6448:is",
+        "massive:6448:it",
+        "massive:6448:ja",
+        "massive:6448:jv",
+        "massive:6448:lv",
+        "massive:6448:ms",
+        "massive:6448:nb",
+        "massive:6448:nl",
+        "massive:6448:pl",
+        "massive:6448:pt",
+        "massive:6448:sv",
+        "massive:6448:th",
+        "massive:6448:tl",
+        "massive:6448:tr",
+        "massive:6448:vi",
+        "massive:6448:zh",
+        "massive:6448:zh-TW",
+        "massive:6575:af",
+        "massive:6575:ar",
+        "massive:6575:bn",
+        "massive:6575:ca",
+        "massive:6575:da",
+        "massive:6575:de",
+        "massive:6575:el",
+        "massive:6575:en",
+        "massive:6575:es",
+        "massive:6575:fa",
+        "massive:6575:fr",
+        "massive:6575:he",
+        "massive:6575:hi",
+        "massive:6575:id",
+        "massive:6575:it",
+        "massive:6575:ja",
+        "massive:6575:ko",
+        "massive:6575:lv",
+        "massive:6575:ml",
+        "massive:6575:nb",
+        "massive:6575:pl",
+        "massive:6575:pt",
+        "massive:6575:ro",
+        "massive:6575:ru",
+        "massive:6575:sw",
+        "massive:6575:ta",
+        "massive:6575:te",
+        "massive:6575:th",
+        "massive:6575:tr",
+        "massive:6575:vi",
+        "massive:6575:zh",
+        "massive:6575:zh-TW",
+        "massive:8345:ar",
+        "massive:8345:th",
+        "massive:8345:zh-TW",
+        "massive:8681:th",
+        "massive:8681:zh-TW",
+        "massive:9601:ar",
+        "massive:9760:de",
+        "massive:9760:id",
+        "massive:9760:vi",
+        "massive:9760:zh",
+        "massive:9760:zh-TW"
+      ],
+      "matches": {
+        "massive:10286:zh-TW": {
+          "documents": {
+            "budget": 40,
+            "legacy": 16,
+            "wiki": 1
+          },
+          "scalars": 2
+        },
+        "massive:10302:sw": {
+          "documents": {
+            "wiki": 6
+          },
+          "scalars": 6
+        },
+        "massive:10357:ar": {
+          "documents": {
+            "wiki": 4
+          },
+          "scalars": 4
+        },
+        "massive:10357:en": {
+          "documents": {
+            "budget": 2
+          },
+          "scalars": 9
+        },
+        "massive:10357:fa": {
+          "documents": {
+            "wiki": 2
+          },
+          "scalars": 7
+        },
+        "massive:10357:sw": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 12
+        },
+        "massive:10357:th": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 8
+        },
+        "massive:10357:zh": {
+          "documents": {
+            "budget": 1,
+            "legacy": 1
+          },
+          "scalars": 3
+        },
+        "massive:10357:zh-TW": {
+          "documents": {
+            "budget": 13,
+            "legacy": 2
+          },
+          "scalars": 3
+        },
+        "massive:11438:zh-TW": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 3
+        },
+        "massive:12263:af": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 8
+        },
+        "massive:12263:az": {
+          "documents": {
+            "legacy": 1,
+            "wiki": 37
+          },
+          "scalars": 4
+        },
+        "massive:12263:bn": {
+          "documents": {
+            "wiki": 20
+          },
+          "scalars": 4
+        },
+        "massive:12263:ca": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 8
+        },
+        "massive:12263:de": {
+          "documents": {
+            "legacy": 1,
+            "wiki": 5
+          },
+          "scalars": 7
+        },
+        "massive:12263:el": {
+          "documents": {
+            "wiki": 6
+          },
+          "scalars": 6
+        },
+        "massive:12263:en": {
+          "documents": {
+            "budget": 58,
+            "legacy": 84,
+            "wiki": 19
+          },
+          "scalars": 10
+        },
+        "massive:12263:es": {
+          "documents": {
+            "budget": 58,
+            "legacy": 84,
+            "wiki": 19
+          },
+          "scalars": 10
+        },
+        "massive:12263:fa": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 8
+        },
+        "massive:12263:fi": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 10
+        },
+        "massive:12263:fr": {
+          "documents": {
+            "budget": 94,
+            "legacy": 111,
+            "wiki": 48
+          },
+          "scalars": 5
+        },
+        "massive:12263:he": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 9
+        },
+        "massive:12263:hi": {
+          "documents": {
+            "wiki": 10
+          },
+          "scalars": 8
+        },
+        "massive:12263:hu": {
+          "documents": {
+            "legacy": 1
+          },
+          "scalars": 12
+        },
+        "massive:12263:id": {
+          "documents": {
+            "wiki": 7
+          },
+          "scalars": 7
+        },
+        "massive:12263:it": {
+          "documents": {
+            "budget": 58,
+            "legacy": 84,
+            "wiki": 19
+          },
+          "scalars": 10
+        },
+        "massive:12263:jv": {
+          "documents": {
+            "budget": 12,
+            "legacy": 16,
+            "wiki": 48
+          },
+          "scalars": 9
+        },
+        "massive:12263:ko": {
+          "documents": {
+            "wiki": 8
+          },
+          "scalars": 3
+        },
+        "massive:12263:ml": {
+          "documents": {
+            "wiki": 3
+          },
+          "scalars": 13
+        },
+        "massive:12263:ms": {
+          "documents": {
+            "budget": 58,
+            "legacy": 84,
+            "wiki": 19
+          },
+          "scalars": 10
+        },
+        "massive:12263:nl": {
+          "documents": {
+            "legacy": 1,
+            "wiki": 3
+          },
+          "scalars": 7
+        },
+        "massive:12263:pl": {
+          "documents": {
+            "legacy": 2,
+            "wiki": 8
+          },
+          "scalars": 8
+        },
+        "massive:12263:ro": {
+          "documents": {
+            "budget": 58,
+            "legacy": 84,
+            "wiki": 19
+          },
+          "scalars": 10
+        },
+        "massive:12263:sv": {
+          "documents": {
+            "budget": 3,
+            "legacy": 5,
+            "wiki": 3
+          },
+          "scalars": 9
+        },
+        "massive:12263:sw": {
+          "documents": {
+            "budget": 5,
+            "legacy": 1,
+            "wiki": 18
+          },
+          "scalars": 7
+        },
+        "massive:12263:ta": {
+          "documents": {
+            "wiki": 7
+          },
+          "scalars": 5
+        },
+        "massive:12263:te": {
+          "documents": {
+            "wiki": 5
+          },
+          "scalars": 10
+        },
+        "massive:12263:th": {
+          "documents": {
+            "wiki": 6
+          },
+          "scalars": 9
+        },
+        "massive:12263:tl": {
+          "documents": {
+            "budget": 1,
+            "legacy": 7,
+            "wiki": 3
+          },
+          "scalars": 6
+        },
+        "massive:12263:tr": {
+          "documents": {
+            "budget": 1,
+            "legacy": 3,
+            "wiki": 17
+          },
+          "scalars": 6
+        },
+        "massive:12263:ur": {
+          "documents": {
+            "wiki": 5
+          },
+          "scalars": 5
+        },
+        "massive:12263:vi": {
+          "documents": {
+            "wiki": 16
+          },
+          "scalars": 6
+        },
+        "massive:12263:zh": {
+          "documents": {
+            "budget": 70,
+            "legacy": 22
+          },
+          "scalars": 2
+        },
+        "massive:12263:zh-TW": {
+          "documents": {
+            "budget": 6,
+            "legacy": 1
+          },
+          "scalars": 3
+        },
+        "massive:12736:de": {
+          "documents": {
+            "wiki": 2
+          },
+          "scalars": 15
+        },
+        "massive:12736:en": {
+          "documents": {
+            "legacy": 1
+          },
+          "scalars": 12
+        },
+        "massive:12736:ja": {
+          "documents": {
+            "budget": 6,
+            "legacy": 4,
+            "wiki": 2
+          },
+          "scalars": 4
+        },
+        "massive:12736:vi": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 21
+        },
+        "massive:12736:zh": {
+          "documents": {
+            "budget": 6,
+            "legacy": 4,
+            "wiki": 2
+          },
+          "scalars": 4
+        },
+        "massive:12736:zh-TW": {
+          "documents": {
+            "legacy": 2
+          },
+          "scalars": 2
+        },
+        "massive:12817:zh-TW": {
+          "documents": {
+            "budget": 5,
+            "legacy": 4
+          },
+          "scalars": 4
+        },
+        "massive:16593:zh-TW": {
+          "documents": {
+            "budget": 43,
+            "legacy": 11
+          },
+          "scalars": 3
+        },
+        "massive:17015:pl": {
+          "documents": {
+            "wiki": 5
+          },
+          "scalars": 9
+        },
+        "massive:2093:ar": {
+          "documents": {
+            "wiki": 3
+          },
+          "scalars": 6
+        },
+        "massive:2451:ar": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 7
+        },
+        "massive:2451:en": {
+          "documents": {
+            "budget": 1,
+            "legacy": 1
+          },
+          "scalars": 13
+        },
+        "massive:2451:hi": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 6
+        },
+        "massive:2451:it": {
+          "documents": {
+            "wiki": 5
+          },
+          "scalars": 10
+        },
+        "massive:2451:ja": {
+          "documents": {
+            "budget": 14,
+            "legacy": 6
+          },
+          "scalars": 2
+        },
+        "massive:2451:sw": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 8
+        },
+        "massive:2451:tr": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 8
+        },
+        "massive:2451:zh": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 2
+        },
+        "massive:2451:zh-TW": {
+          "documents": {
+            "budget": 14,
+            "legacy": 6
+          },
+          "scalars": 2
+        },
+        "massive:3178:ar": {
+          "documents": {
+            "legacy": 6
+          },
+          "scalars": 9
+        },
+        "massive:3193:ur": {
+          "documents": {
+            "budget": 2593,
+            "legacy": 1799,
+            "wiki": 1535
+          },
+          "scalars": 1
+        },
+        "massive:3595:bn": {
+          "documents": {
+            "wiki": 4
+          },
+          "scalars": 7
+        },
+        "massive:3595:de": {
+          "documents": {
+            "legacy": 1
+          },
+          "scalars": 6
+        },
+        "massive:3595:el": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 11
+        },
+        "massive:3595:en": {
+          "documents": {
+            "budget": 4,
+            "legacy": 1
+          },
+          "scalars": 8
+        },
+        "massive:3595:he": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 9
+        },
+        "massive:3595:pl": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 7
+        },
+        "massive:3595:ur": {
+          "documents": {
+            "wiki": 11
+          },
+          "scalars": 4
+        },
+        "massive:3595:zh": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 2
+        },
+        "massive:3741:sw": {
+          "documents": {
+            "legacy": 1,
+            "wiki": 8
+          },
+          "scalars": 5
+        },
+        "massive:4452:en": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 10
+        },
+        "massive:4452:zh": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 4
+        },
+        "massive:4452:zh-TW": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 4
+        },
+        "massive:46:es": {
+          "documents": {
+            "wiki": 6
+          },
+          "scalars": 8
+        },
+        "massive:46:th": {
+          "documents": {
+            "wiki": 8
+          },
+          "scalars": 4
+        },
+        "massive:512:sw": {
+          "documents": {
+            "wiki": 2
+          },
+          "scalars": 10
+        },
+        "massive:512:zh": {
+          "documents": {
+            "budget": 33,
+            "legacy": 13
+          },
+          "scalars": 2
+        },
+        "massive:6061:zh": {
+          "documents": {
+            "legacy": 1
+          },
+          "scalars": 3
+        },
+        "massive:6061:zh-TW": {
+          "documents": {
+            "legacy": 1
+          },
+          "scalars": 3
+        },
+        "massive:6371:ar": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 5
+        },
+        "massive:6371:en": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 8
+        },
+        "massive:6371:he": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 8
+        },
+        "massive:6371:is": {
+          "documents": {
+            "budget": 4,
+            "wiki": 3
+          },
+          "scalars": 5
+        },
+        "massive:6371:ro": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 8
+        },
+        "massive:6371:sv": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 8
+        },
+        "massive:6371:sw": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 8
+        },
+        "massive:6371:vi": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 7
+        },
+        "massive:6371:zh": {
+          "documents": {
+            "legacy": 1
+          },
+          "scalars": 4
+        },
+        "massive:6448:bn": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 7
+        },
+        "massive:6448:ca": {
+          "documents": {
+            "budget": 15,
+            "legacy": 9,
+            "wiki": 4
+          },
+          "scalars": 5
+        },
+        "massive:6448:cy": {
+          "documents": {
+            "budget": 15,
+            "legacy": 9,
+            "wiki": 4
+          },
+          "scalars": 5
+        },
+        "massive:6448:de": {
+          "documents": {
+            "budget": 15,
+            "legacy": 9,
+            "wiki": 4
+          },
+          "scalars": 5
+        },
+        "massive:6448:en": {
+          "documents": {
+            "budget": 15,
+            "legacy": 9,
+            "wiki": 4
+          },
+          "scalars": 5
+        },
+        "massive:6448:es": {
+          "documents": {
+            "budget": 15,
+            "legacy": 9,
+            "wiki": 4
+          },
+          "scalars": 5
+        },
+        "massive:6448:fr": {
+          "documents": {
+            "budget": 15,
+            "legacy": 9,
+            "wiki": 4
+          },
+          "scalars": 5
+        },
+        "massive:6448:hu": {
+          "documents": {
+            "budget": 15,
+            "legacy": 9,
+            "wiki": 4
+          },
+          "scalars": 5
+        },
+        "massive:6448:id": {
+          "documents": {
+            "budget": 15,
+            "legacy": 9,
+            "wiki": 4
+          },
+          "scalars": 5
+        },
+        "massive:6448:is": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 5
+        },
+        "massive:6448:it": {
+          "documents": {
+            "legacy": 1
+          },
+          "scalars": 7
+        },
+        "massive:6448:ja": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 4
+        },
+        "massive:6448:jv": {
+          "documents": {
+            "budget": 15,
+            "legacy": 9,
+            "wiki": 4
+          },
+          "scalars": 5
+        },
+        "massive:6448:lv": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 6
+        },
+        "massive:6448:ms": {
+          "documents": {
+            "budget": 15,
+            "legacy": 9,
+            "wiki": 4
+          },
+          "scalars": 5
+        },
+        "massive:6448:nb": {
+          "documents": {
+            "budget": 15,
+            "legacy": 9,
+            "wiki": 4
+          },
+          "scalars": 5
+        },
+        "massive:6448:nl": {
+          "documents": {
+            "budget": 15,
+            "legacy": 9,
+            "wiki": 4
+          },
+          "scalars": 5
+        },
+        "massive:6448:pl": {
+          "documents": {
+            "budget": 15,
+            "legacy": 9,
+            "wiki": 4
+          },
+          "scalars": 5
+        },
+        "massive:6448:pt": {
+          "documents": {
+            "budget": 7,
+            "legacy": 14,
+            "wiki": 44
+          },
+          "scalars": 5
+        },
+        "massive:6448:sv": {
+          "documents": {
+            "budget": 15,
+            "legacy": 9,
+            "wiki": 4
+          },
+          "scalars": 5
+        },
+        "massive:6448:th": {
+          "documents": {
+            "wiki": 2
+          },
+          "scalars": 8
+        },
+        "massive:6448:tl": {
+          "documents": {
+            "budget": 15,
+            "legacy": 9,
+            "wiki": 4
+          },
+          "scalars": 5
+        },
+        "massive:6448:tr": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 12
+        },
+        "massive:6448:vi": {
+          "documents": {
+            "budget": 15,
+            "legacy": 9,
+            "wiki": 4
+          },
+          "scalars": 5
+        },
+        "massive:6448:zh": {
+          "documents": {
+            "budget": 4,
+            "legacy": 2
+          },
+          "scalars": 3
+        },
+        "massive:6448:zh-TW": {
+          "documents": {
+            "budget": 14,
+            "legacy": 4
+          },
+          "scalars": 2
+        },
+        "massive:6575:af": {
+          "documents": {
+            "budget": 20,
+            "legacy": 12,
+            "wiki": 30
+          },
+          "scalars": 6
+        },
+        "massive:6575:ar": {
+          "documents": {
+            "wiki": 4
+          },
+          "scalars": 6
+        },
+        "massive:6575:bn": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 7
+        },
+        "massive:6575:ca": {
+          "documents": {
+            "wiki": 21
+          },
+          "scalars": 7
+        },
+        "massive:6575:da": {
+          "documents": {
+            "budget": 4,
+            "legacy": 5,
+            "wiki": 1
+          },
+          "scalars": 7
+        },
+        "massive:6575:de": {
+          "documents": {
+            "wiki": 4
+          },
+          "scalars": 8
+        },
+        "massive:6575:el": {
+          "documents": {
+            "wiki": 3
+          },
+          "scalars": 4
+        },
+        "massive:6575:en": {
+          "documents": {
+            "budget": 85,
+            "legacy": 30,
+            "wiki": 4
+          },
+          "scalars": 6
+        },
+        "massive:6575:es": {
+          "documents": {
+            "wiki": 5
+          },
+          "scalars": 7
+        },
+        "massive:6575:fa": {
+          "documents": {
+            "wiki": 3
+          },
+          "scalars": 6
+        },
+        "massive:6575:fr": {
+          "documents": {
+            "wiki": 21
+          },
+          "scalars": 7
+        },
+        "massive:6575:he": {
+          "documents": {
+            "wiki": 3
+          },
+          "scalars": 5
+        },
+        "massive:6575:hi": {
+          "documents": {
+            "wiki": 3
+          },
+          "scalars": 5
+        },
+        "massive:6575:id": {
+          "documents": {
+            "wiki": 2
+          },
+          "scalars": 7
+        },
+        "massive:6575:it": {
+          "documents": {
+            "wiki": 5
+          },
+          "scalars": 6
+        },
+        "massive:6575:ja": {
+          "documents": {
+            "budget": 54,
+            "legacy": 34,
+            "wiki": 4
+          },
+          "scalars": 2
+        },
+        "massive:6575:ko": {
+          "documents": {
+            "wiki": 4
+          },
+          "scalars": 2
+        },
+        "massive:6575:lv": {
+          "documents": {
+            "budget": 1,
+            "legacy": 1,
+            "wiki": 1
+          },
+          "scalars": 4
+        },
+        "massive:6575:ml": {
+          "documents": {
+            "wiki": 8
+          },
+          "scalars": 8
+        },
+        "massive:6575:nb": {
+          "documents": {
+            "budget": 4,
+            "legacy": 5,
+            "wiki": 1
+          },
+          "scalars": 7
+        },
+        "massive:6575:pl": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 7
+        },
+        "massive:6575:pt": {
+          "documents": {
+            "wiki": 5
+          },
+          "scalars": 7
+        },
+        "massive:6575:ro": {
+          "documents": {
+            "budget": 20,
+            "legacy": 12,
+            "wiki": 30
+          },
+          "scalars": 6
+        },
+        "massive:6575:ru": {
+          "documents": {
+            "wiki": 2
+          },
+          "scalars": 8
+        },
+        "massive:6575:sw": {
+          "documents": {
+            "wiki": 8
+          },
+          "scalars": 5
+        },
+        "massive:6575:ta": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 9
+        },
+        "massive:6575:te": {
+          "documents": {
+            "wiki": 3
+          },
+          "scalars": 7
+        },
+        "massive:6575:th": {
+          "documents": {
+            "wiki": 5
+          },
+          "scalars": 3
+        },
+        "massive:6575:tr": {
+          "documents": {
+            "wiki": 4
+          },
+          "scalars": 8
+        },
+        "massive:6575:vi": {
+          "documents": {
+            "wiki": 2
+          },
+          "scalars": 7
+        },
+        "massive:6575:zh": {
+          "documents": {
+            "budget": 54,
+            "legacy": 34,
+            "wiki": 4
+          },
+          "scalars": 2
+        },
+        "massive:6575:zh-TW": {
+          "documents": {
+            "budget": 54,
+            "legacy": 34,
+            "wiki": 4
+          },
+          "scalars": 2
+        },
+        "massive:8345:ar": {
+          "documents": {
+            "wiki": 30
+          },
+          "scalars": 6
+        },
+        "massive:8345:th": {
+          "documents": {
+            "wiki": 6
+          },
+          "scalars": 9
+        },
+        "massive:8345:zh-TW": {
+          "documents": {
+            "budget": 157,
+            "legacy": 51
+          },
+          "scalars": 2
+        },
+        "massive:8681:th": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 7
+        },
+        "massive:8681:zh-TW": {
+          "documents": {
+            "budget": 70,
+            "legacy": 11,
+            "wiki": 4
+          },
+          "scalars": 2
+        },
+        "massive:9601:ar": {
+          "documents": {
+            "legacy": 1
+          },
+          "scalars": 13
+        },
+        "massive:9760:de": {
+          "documents": {
+            "budget": 44,
+            "legacy": 33,
+            "wiki": 2
+          },
+          "scalars": 5
+        },
+        "massive:9760:id": {
+          "documents": {
+            "wiki": 7
+          },
+          "scalars": 8
+        },
+        "massive:9760:vi": {
+          "documents": {
+            "wiki": 1
+          },
+          "scalars": 8
+        },
+        "massive:9760:zh": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 4
+        },
+        "massive:9760:zh-TW": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 4
+        }
+      },
+      "n": 16640,
+      "overlap": 161
+    },
+    "ud": {
+      "by_source": {
+        "budget": 9,
+        "legacy": 3,
+        "wiki": 2
+      },
+      "exclude_groups": [
+        "en:email-enronsent04_02-0009",
+        "en:email-enronsent18_02-0015",
+        "en:email-enronsent21_01-0007",
+        "en:email-enronsent21_02-0062",
+        "en:email-enronsent23_06-0001",
+        "en:email-enronsent32_01-0018",
+        "en:email-enronsent36_01-0012",
+        "en:reviews-118668-0001",
+        "zh:dev-s243"
+      ],
+      "hit_ids": [
+        "en:email-enronsent04_02-0009",
+        "en:email-enronsent18_02-0015",
+        "en:email-enronsent21_01-0007",
+        "en:email-enronsent21_02-0062",
+        "en:email-enronsent23_06-0001",
+        "en:email-enronsent32_01-0018",
+        "en:email-enronsent36_01-0012",
+        "en:reviews-118668-0001",
+        "zh:dev-s243"
+      ],
+      "matches": {
+        "en:email-enronsent04_02-0009": {
+          "documents": {
+            "budget": 9,
+            "legacy": 5
+          },
+          "scalars": 5
+        },
+        "en:email-enronsent18_02-0015": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 6
+        },
+        "en:email-enronsent21_01-0007": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 14
+        },
+        "en:email-enronsent21_02-0062": {
+          "documents": {
+            "budget": 768,
+            "legacy": 502,
+            "wiki": 18
+          },
+          "scalars": 3
+        },
+        "en:email-enronsent23_06-0001": {
+          "documents": {
+            "budget": 3,
+            "wiki": 1
+          },
+          "scalars": 3
+        },
+        "en:email-enronsent32_01-0018": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 10
+        },
+        "en:email-enronsent36_01-0012": {
+          "documents": {
+            "budget": 1,
+            "legacy": 1
+          },
+          "scalars": 7
+        },
+        "en:reviews-118668-0001": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 16
+        },
+        "zh:dev-s243": {
+          "documents": {
+            "budget": 1
+          },
+          "scalars": 48
+        }
+      },
+      "n": 1200,
+      "overlap": 9
+    },
+    "xnli": {
+      "by_source": {
+        "budget": 1,
+        "legacy": 1,
+        "wiki": 1
+      },
+      "exclude_groups": [
+        "xnli:1538"
+      ],
+      "hit_ids": [
+        "xnli:1538:de"
+      ],
+      "matches": {
+        "xnli:1538:de": {
+          "documents": {
+            "budget": 506,
+            "legacy": 236,
+            "wiki": 155
+          },
+          "scalars": 3
+        }
+      },
+      "n": 4800,
+      "overlap": 1
+    }
+  }
+}

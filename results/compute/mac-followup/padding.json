@@ -1,0 +1,247 @@
+{
+  "device": "Apple M5 Pro",
+  "mlx": "0.32.5",
+  "method": "Single QKV linear at width 1024. Same 161 real rows, right zero padding, zero upstream gradient for padding. Compare the forward scalar and input and weight gradients with width 256. Dense analytical dW is an additional reference, not a precision benchmark.",
+  "runs": [
+    {
+      "trial": 0,
+      "width": 168,
+      "forward_abs_delta": 7.152557373046875e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.3560374677181244,
+      "dw_vs_dense": 0.365680456161499
+    },
+    {
+      "trial": 0,
+      "width": 176,
+      "forward_abs_delta": 2.384185791015625e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.133881613612175
+    },
+    {
+      "trial": 0,
+      "width": 184,
+      "forward_abs_delta": 2.384185791015625e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.43367984890937805,
+      "dw_vs_dense": 0.4416523277759552
+    },
+    {
+      "trial": 0,
+      "width": 192,
+      "forward_abs_delta": 4.76837158203125e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.133881613612175
+    },
+    {
+      "trial": 0,
+      "width": 200,
+      "forward_abs_delta": 4.76837158203125e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.5009894371032715,
+      "dw_vs_dense": 0.5072798132896423
+    },
+    {
+      "trial": 0,
+      "width": 208,
+      "forward_abs_delta": 2.384185791015625e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.133881613612175
+    },
+    {
+      "trial": 0,
+      "width": 216,
+      "forward_abs_delta": 2.384185791015625e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.5586085319519043,
+      "dw_vs_dense": 0.5637229084968567
+    },
+    {
+      "trial": 0,
+      "width": 224,
+      "forward_abs_delta": 2.384185791015625e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.133881613612175
+    },
+    {
+      "trial": 0,
+      "width": 240,
+      "forward_abs_delta": 2.384185791015625e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.133881613612175
+    },
+    {
+      "trial": 0,
+      "width": 256,
+      "forward_abs_delta": 0.0,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.133881613612175
+    },
+    {
+      "trial": 1,
+      "width": 168,
+      "forward_abs_delta": 2.384185791015625e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.36043477058410645,
+      "dw_vs_dense": 0.3700876832008362
+    },
+    {
+      "trial": 1,
+      "width": 176,
+      "forward_abs_delta": 2.384185791015625e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.1343093365430832
+    },
+    {
+      "trial": 1,
+      "width": 184,
+      "forward_abs_delta": 2.384185791015625e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.4340369999408722,
+      "dw_vs_dense": 0.44111067056655884
+    },
+    {
+      "trial": 1,
+      "width": 192,
+      "forward_abs_delta": 0.0,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.1343093365430832
+    },
+    {
+      "trial": 1,
+      "width": 200,
+      "forward_abs_delta": 4.76837158203125e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.5024792551994324,
+      "dw_vs_dense": 0.508686900138855
+    },
+    {
+      "trial": 1,
+      "width": 208,
+      "forward_abs_delta": 2.384185791015625e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.1343093365430832
+    },
+    {
+      "trial": 1,
+      "width": 216,
+      "forward_abs_delta": 2.384185791015625e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.5562052130699158,
+      "dw_vs_dense": 0.561145544052124
+    },
+    {
+      "trial": 1,
+      "width": 224,
+      "forward_abs_delta": 4.76837158203125e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.1343093365430832
+    },
+    {
+      "trial": 1,
+      "width": 240,
+      "forward_abs_delta": 2.384185791015625e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.1343093365430832
+    },
+    {
+      "trial": 1,
+      "width": 256,
+      "forward_abs_delta": 0.0,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.1343093365430832
+    },
+    {
+      "trial": 2,
+      "width": 168,
+      "forward_abs_delta": 5.960464477539062e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.3539833426475525,
+      "dw_vs_dense": 0.364012748003006
+    },
+    {
+      "trial": 2,
+      "width": 176,
+      "forward_abs_delta": 7.152557373046875e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.13416264951229095
+    },
+    {
+      "trial": 2,
+      "width": 184,
+      "forward_abs_delta": 0.0,
+      "dx_relative": 0.0,
+      "dw_relative": 0.4300835430622101,
+      "dw_vs_dense": 0.43796029686927795
+    },
+    {
+      "trial": 2,
+      "width": 192,
+      "forward_abs_delta": 0.0,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.13416264951229095
+    },
+    {
+      "trial": 2,
+      "width": 200,
+      "forward_abs_delta": 2.384185791015625e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.502534806728363,
+      "dw_vs_dense": 0.5084272623062134
+    },
+    {
+      "trial": 2,
+      "width": 208,
+      "forward_abs_delta": 2.384185791015625e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.13416264951229095
+    },
+    {
+      "trial": 2,
+      "width": 216,
+      "forward_abs_delta": 4.76837158203125e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.5557984113693237,
+      "dw_vs_dense": 0.5601105690002441
+    },
+    {
+      "trial": 2,
+      "width": 224,
+      "forward_abs_delta": 0.0,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.13416264951229095
+    },
+    {
+      "trial": 2,
+      "width": 240,
+      "forward_abs_delta": 2.384185791015625e-07,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.13416264951229095
+    },
+    {
+      "trial": 2,
+      "width": 256,
+      "forward_abs_delta": 0.0,
+      "dx_relative": 0.0,
+      "dw_relative": 0.0,
+      "dw_vs_dense": 0.13416264951229095
+    }
+  ]
+}

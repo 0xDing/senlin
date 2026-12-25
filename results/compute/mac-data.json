@@ -1,0 +1,102 @@
+{
+  "script_sha256": "fc52b7c0d57a957e2fdd85ed22c25244ce288360a8499befcc0247abf1d43341",
+  "uni_sha256": "f98e6500b38e52341f77257b210727169501c086533229733edb1bac36d8dfd5",
+  "bpe_sha256": "9eaecb9770d8bf738111107c27871c1f128d53c142a1b1cb20f56280b5209b94",
+  "layout": {
+    "width": 129,
+    "BOS": 129732,
+    "EOS": 129733,
+    "PAD": 129734
+  },
+  "candidate_scalars": {
+    "zh": 256,
+    "en": 640,
+    "code": 640
+  },
+  "partition": "Python release by project, English by hostname, Chinese by article ID",
+  "sampling": "Per document use a random offset followed by disjoint fixed-size spans. Shuffle candidates per domain. Shorten raw prefix to floor(length*127/max(uni,bpe)) until both encoders fit. Independently encode that raw span on both sides and verify exact round trips. Reject empty or whitespace-normalized duplicate chunks across and within splits. Interleave shuffled triplets with one row per domain. EOS marks the end of a sampled window. Token totals exclude all special IDs. Source sidecars list document ID, start and length in Unicode scalars in NPZ order.",
+  "splits": {
+    "train": {
+      "seed": 6143,
+      "input_sha256": "bf76f082acfd02263f85c57aee3aaec11ab413bdd70cac602dd7c216904ca51c",
+      "npz_sha256": "972e1ecf560b9c5e5565b4d1eba59d0dae21722e8fc7ebd023e27c2bf94a6c7e",
+      "sources_sha256": "a547cf2f9357ffd094c910f72369950d62a0c91bf4589fa018be4d7fad17152b",
+      "rows": 6000,
+      "documents": 2425,
+      "duplicates_or_empty_rejected": 0,
+      "zh": {
+        "rows": 2000,
+        "chars": 401639,
+        "uni": 248289,
+        "bpe": 227330
+      },
+      "en": {
+        "rows": 2000,
+        "chars": 1062864,
+        "uni": 251208,
+        "bpe": 227466
+      },
+      "code": {
+        "rows": 2000,
+        "chars": 991972,
+        "uni": 247939,
+        "bpe": 238564
+      }
+    },
+    "dev": {
+      "seed": 6144,
+      "input_sha256": "dbe01cf5cba4a897f9ad3f0c8ca39d3084891ebc80ed47fc66b965a5262c3a0f",
+      "npz_sha256": "5b7dcca1de60f2cf78f78afae6c63fe91a85d498eb7233323d2409ab19c0ae7b",
+      "sources_sha256": "eb5a3987c408175295969aca2f013a41bff09dc52d48b3a62774319c41437c30",
+      "rows": 192,
+      "documents": 106,
+      "duplicates_or_empty_rejected": 0,
+      "zh": {
+        "rows": 64,
+        "chars": 12505,
+        "uni": 7941,
+        "bpe": 7508
+      },
+      "en": {
+        "rows": 64,
+        "chars": 34020,
+        "uni": 8038,
+        "bpe": 7376
+      },
+      "code": {
+        "rows": 64,
+        "chars": 32630,
+        "uni": 7916,
+        "bpe": 7662
+      }
+    },
+    "test": {
+      "seed": 6145,
+      "input_sha256": "af6d94a0cead095cc185ddf73832732bc5be86598a4d942657f6fd47641c4379",
+      "npz_sha256": "2cda47cf0943c42088de29a8fc355b300867bc0a1ac53b71ca5a0d8150c52b46",
+      "sources_sha256": "0faee56f2ac4409027b048eaa2cb412705fe4b5287976d9cd0b303049d76d675",
+      "rows": 192,
+      "documents": 91,
+      "duplicates_or_empty_rejected": 0,
+      "zh": {
+        "rows": 64,
+        "chars": 12403,
+        "uni": 7990,
+        "bpe": 7385
+      },
+      "en": {
+        "rows": 64,
+        "chars": 33115,
+        "uni": 8030,
+        "bpe": 7380
+      },
+      "code": {
+        "rows": 64,
+        "chars": 31565,
+        "uni": 7866,
+        "bpe": 7744
+      }
+    }
+  },
+  "unique_whitespace_normalized_chunks": 6384
+}

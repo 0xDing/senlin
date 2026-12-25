@@ -1,0 +1,350 @@
+{
+  "hardware": "Apple M5 Pro",
+  "rustc": "1.100.0",
+  "method": "CPU, 2 warmups then 7 rotated runs per operation. First build and final build in separate processes. Validation outside timing.",
+  "first_build": "Local 0.4.0 prototype before moving Python ID checks into Rust and writing contiguous batch columns. Same Rust Unigram encoder and same benchmark.",
+  "before": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "torch": "2.16.0",
+    "target": [
+      "Darwin",
+      "arm64"
+    ],
+    "vocab_sha256": "f98e6500b38e52341f77257b210727169501c086533229733edb1bac36d8dfd5",
+    "corpus": "dbe01cf5cba4a897f9ad3f0c8ca39d3084891ebc80ed47fc66b965a5262c3a0f",
+    "documents": 211,
+    "scalars": 877553,
+    "text_ids": 328646,
+    "threads": "4",
+    "pack": {
+      "max_length": 10068,
+      "add_special_tokens": true,
+      "pack": true
+    },
+    "ms_min_median_max": {
+      "single": [
+        17.810625,
+        18.091667,
+        18.639
+      ],
+      "batch": [
+        6.106625,
+        6.284542,
+        6.747667
+      ],
+      "decode": [
+        11.922416,
+        12.043667,
+        12.443375
+      ],
+      "packed_np": [
+        5.188334,
+        5.41475,
+        5.770042
+      ],
+      "packed_pt": [
+        5.224042,
+        5.629083,
+        5.745833
+      ],
+      "collate_np": [
+        12.829417,
+        12.97975,
+        13.698416
+      ]
+    },
+    "runs_ms": {
+      "single": [
+        18.291708,
+        18.236084,
+        18.639,
+        17.941959,
+        17.810625,
+        17.920791,
+        18.091667
+      ],
+      "batch": [
+        6.284542,
+        6.269209,
+        6.433917,
+        6.106625,
+        6.1525,
+        6.747667,
+        6.412
+      ],
+      "decode": [
+        12.0725,
+        12.443375,
+        12.027584,
+        12.043667,
+        12.002125,
+        12.052542,
+        11.922416
+      ],
+      "packed_np": [
+        5.47875,
+        5.188334,
+        5.770042,
+        5.574708,
+        5.34025,
+        5.41475,
+        5.379417
+      ],
+      "packed_pt": [
+        5.224042,
+        5.533792,
+        5.629083,
+        5.677542,
+        5.63225,
+        5.438625,
+        5.745833
+      ],
+      "collate_np": [
+        12.840042,
+        12.829417,
+        13.698416,
+        12.858792,
+        13.074042,
+        12.97975,
+        12.980958
+      ]
+    }
+  },
+  "after": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "torch": "2.16.0",
+    "target": [
+      "Darwin",
+      "arm64"
+    ],
+    "vocab_sha256": "f98e6500b38e52341f77257b210727169501c086533229733edb1bac36d8dfd5",
+    "corpus": "dbe01cf5cba4a897f9ad3f0c8ca39d3084891ebc80ed47fc66b965a5262c3a0f",
+    "documents": 211,
+    "scalars": 877553,
+    "text_ids": 328646,
+    "threads": "4",
+    "pack": {
+      "max_length": 10068,
+      "add_special_tokens": true,
+      "pack": true
+    },
+    "ms_min_median_max": {
+      "single": [
+        17.747333,
+        18.090375,
+        18.5205
+      ],
+      "batch": [
+        6.192959,
+        6.264834,
+        6.4365
+      ],
+      "decode": [
+        3.4375,
+        3.524208,
+        3.681916
+      ],
+      "packed_np": [
+        4.676125,
+        4.795958,
+        4.993375
+      ],
+      "packed_pt": [
+        4.622791,
+        4.721083,
+        4.981375
+      ],
+      "collate_np": [
+        4.670958,
+        4.755459,
+        4.835
+      ]
+    },
+    "runs_ms": {
+      "single": [
+        17.932875,
+        18.5205,
+        18.507958,
+        17.907833,
+        17.747333,
+        18.336042,
+        18.090375
+      ],
+      "batch": [
+        6.352708,
+        6.264834,
+        6.23575,
+        6.39675,
+        6.192959,
+        6.4365,
+        6.2345
+      ],
+      "decode": [
+        3.487792,
+        3.479875,
+        3.614208,
+        3.4375,
+        3.681916,
+        3.531375,
+        3.524208
+      ],
+      "packed_np": [
+        4.676125,
+        4.993375,
+        4.795958,
+        4.739084,
+        4.857375,
+        4.679166,
+        4.811083
+      ],
+      "packed_pt": [
+        4.721083,
+        4.981375,
+        4.64875,
+        4.83275,
+        4.719458,
+        4.931458,
+        4.622791
+      ],
+      "collate_np": [
+        4.777709,
+        4.757708,
+        4.835,
+        4.671709,
+        4.755459,
+        4.75075,
+        4.670958
+      ]
+    }
+  },
+  "single_doc_reference": {
+    "python": "3.12.16",
+    "tokenizers": "0.23.3",
+    "corpus": "dbe01cf5cba4a897f9ad3f0c8ca39d3084891ebc80ed47fc66b965a5262c3a0f",
+    "documents": 211,
+    "scalars": 877553,
+    "tokens": {
+      "python": 328646,
+      "rust": 328646,
+      "bpe": 309958
+    },
+    "scalars_per_second_min_median_max": {
+      "python": {
+        "encode": [
+          1383737,
+          1432587,
+          1476063
+        ],
+        "decode": [
+          54391396,
+          58610333,
+          59687502
+        ]
+      },
+      "rust": {
+        "encode": [
+          46073332,
+          46568432,
+          48303122
+        ],
+        "decode": [
+          145531182,
+          150058210,
+          151771086
+        ]
+      },
+      "bpe": {
+        "encode": [
+          4783366,
+          4937487,
+          5036918
+        ],
+        "decode": [
+          37882915,
+          38443852,
+          39223095
+        ]
+      }
+    },
+    "runs": {
+      "python": {
+        "encode": [
+          1414123,
+          1383737,
+          1449871,
+          1476063,
+          1425344,
+          1432587,
+          1460704
+        ],
+        "decode": [
+          54391396,
+          56867180,
+          58610333,
+          58899140,
+          58558837,
+          59687502,
+          59505204
+        ]
+      },
+      "rust": {
+        "encode": [
+          46987959,
+          46182240,
+          46073332,
+          48303122,
+          46199462,
+          46568432,
+          47835760
+        ],
+        "decode": [
+          150787687,
+          150058210,
+          148025897,
+          151771086,
+          147531292,
+          145531182,
+          150789841
+        ]
+      },
+      "bpe": {
+        "encode": [
+          5036918,
+          4783366,
+          4937487,
+          4997923,
+          4934809,
+          4950323,
+          4904333
+        ],
+        "decode": [
+          38333995,
+          37882915,
+          39087044,
+          39223095,
+          38443852,
+          38683076,
+          38329392
+        ]
+      }
+    }
+  },
+  "parity": {
+    "valid_scalars": 1112064,
+    "direct_pieces": 127620,
+    "combinations": 2053,
+    "panels": {
+      "n": 33488,
+      "id_digest": "a65d6e299a6c24414fe5742f68b300925364b5f7aa68f6f073eb9e7e9671909e"
+    }
+  },
+  "profile": {
+    "method": "macOS sample, 2 s, interval 1 ms, packed_np, 4 Rayon workers. Selected top-of-stack counts across threads, not wall time.",
+    "daachorse_overlapping_matches": 2537,
+    "Tokenizer::encode": 2271,
+    "Batch::append": 50,
+    "assembly": "otool -tvV on the final arm64 wheel showed add.4s and ushll vector instructions in Batch::append."
+  }
+}

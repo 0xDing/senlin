@@ -1,0 +1,254 @@
+{
+  "attribution": "Article URLs can be reconstructed from document IDs as https://{lang}.wikipedia.org/?curid={page_id}. Retain the original article histories and applicable Wikimedia license information for any redistribution. No source text included here.",
+  "bytes": 14777087,
+  "chars": 8400000,
+  "documents": 2992,
+  "endpoint": "https://datasets-server.huggingface.co/rows?dataset=wikimedia%2Fwikipedia&config=20231101.{lang}&split=train&offset={offset}&length=100",
+  "limitations": "Equal scalar counts, not equal language information content. Offset ranges are convenience samples and favor earlier Wikipedia pages. Different topics and template rates, remaining boilerplate, mixed languages and unseen near-duplicates may bias results. No assurance of exhaustive independence from other corpora.",
+  "per_language": {
+    "ar": {
+      "chars": 350000,
+      "clipped": 16,
+      "documents": 88,
+      "pages": 1,
+      "short_or_incomplete": 5
+    },
+    "bn": {
+      "chars": 350000,
+      "clipped": 6,
+      "documents": 170,
+      "duplicate": 4,
+      "pages": 2,
+      "short_or_incomplete": 2
+    },
+    "de": {
+      "chars": 350000,
+      "clipped": 34,
+      "documents": 60,
+      "duplicate": 3,
+      "pages": 1,
+      "short_or_incomplete": 2
+    },
+    "el": {
+      "chars": 350000,
+      "clipped": 16,
+      "documents": 115,
+      "duplicate": 4,
+      "pages": 2,
+      "short_or_incomplete": 1
+    },
+    "es": {
+      "chars": 350000,
+      "clipped": 32,
+      "documents": 66,
+      "duplicate": 42,
+      "pages": 2
+    },
+    "fa": {
+      "chars": 350000,
+      "clipped": 15,
+      "documents": 112,
+      "duplicate": 1,
+      "pages": 2
+    },
+    "fr": {
+      "chars": 350000,
+      "clipped": 25,
+      "documents": 84,
+      "pages": 1,
+      "short_or_incomplete": 1
+    },
+    "he": {
+      "chars": 350000,
+      "clipped": 16,
+      "documents": 77,
+      "pages": 1,
+      "short_or_incomplete": 10
+    },
+    "hi": {
+      "chars": 350000,
+      "clipped": 13,
+      "documents": 114,
+      "pages": 2,
+      "short_or_incomplete": 16
+    },
+    "id": {
+      "chars": 350000,
+      "clipped": 20,
+      "documents": 109,
+      "pages": 2,
+      "short_or_incomplete": 5
+    },
+    "it": {
+      "chars": 350000,
+      "clipped": 20,
+      "documents": 75,
+      "duplicate": 4,
+      "pages": 1
+    },
+    "ja": {
+      "chars": 350000,
+      "clipped": 16,
+      "documents": 95,
+      "pages": 2,
+      "short_or_incomplete": 10
+    },
+    "ko": {
+      "chars": 350000,
+      "clipped": 12,
+      "documents": 128,
+      "pages": 2,
+      "short_or_incomplete": 16
+    },
+    "ml": {
+      "chars": 350000,
+      "clipped": 12,
+      "documents": 200,
+      "pages": 3,
+      "short_or_incomplete": 1
+    },
+    "pl": {
+      "chars": 350000,
+      "clipped": 25,
+      "documents": 97,
+      "duplicate": 1,
+      "pages": 2,
+      "short_or_incomplete": 7
+    },
+    "pt": {
+      "chars": 350000,
+      "clipped": 18,
+      "documents": 90,
+      "duplicate": 117,
+      "pages": 3
+    },
+    "ru": {
+      "chars": 350000,
+      "clipped": 24,
+      "documents": 79,
+      "pages": 1,
+      "short_or_incomplete": 1
+    },
+    "sw": {
+      "chars": 350000,
+      "clipped": 11,
+      "documents": 227,
+      "duplicate": 1,
+      "pages": 5,
+      "short_or_incomplete": 201
+    },
+    "ta": {
+      "chars": 350000,
+      "clipped": 18,
+      "documents": 108,
+      "duplicate": 1,
+      "pages": 2,
+      "short_or_incomplete": 1
+    },
+    "te": {
+      "chars": 350000,
+      "clipped": 6,
+      "documents": 186,
+      "duplicate": 371,
+      "pages": 6,
+      "short_or_incomplete": 13
+    },
+    "th": {
+      "chars": 350000,
+      "clipped": 13,
+      "documents": 128,
+      "duplicate": 15,
+      "pages": 2,
+      "short_or_incomplete": 11
+    },
+    "tr": {
+      "chars": 350000,
+      "clipped": 11,
+      "documents": 136,
+      "pages": 2,
+      "short_or_incomplete": 3
+    },
+    "ur": {
+      "chars": 350000,
+      "clipped": 11,
+      "documents": 318,
+      "duplicate": 11,
+      "pages": 6,
+      "short_or_incomplete": 261
+    },
+    "vi": {
+      "chars": 350000,
+      "clipped": 20,
+      "documents": 130,
+      "duplicate": 2,
+      "pages": 2,
+      "short_or_incomplete": 3
+    }
+  },
+  "selection": "24 languages, fixed nonadjacent 100-row pages at 15000, 18919, 22838 followed by (4000 + i * 17851) % 77000, with wider offsets selected after observing many near-duplicate and brief articles during train-only acquisition, within-page SHA-256 order of lang/page_id. Drop truncated cells and documents under 200 scalars. Prefix up to 8192 scalars, final prefix trimmed to 350000 scalars per language. Exclude repeated source IDs, NFKC-casefolded whitespace-normalized duplicates and shared fragments of at least 191 normalized characters as detected by 128-character anchors at stride 64.",
+  "sha256": "3b3bc916b3888ef15a7fd2abef40ebff0a953fe6d14bcabfdfc702f8c2b2418a",
+  "source": "https://huggingface.co/datasets/wikimedia/wikipedia/tree/b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+  "source_page_sha256": {
+    "ar-15000": "aec93e897ab7ed401d1853fbe644b5d47c3c2bbff35cb692934d84b5c4170b08",
+    "bn-15000": "8dc0fe2a9f7072e0e8ebc0bc5a256ebe523fef936c7a78e9b85ab2accc19c56a",
+    "bn-18919": "9a005ad361dd82f14bb0cb6396fbc982fb3a13697c68e62c7694a613b252be29",
+    "de-15000": "51a6a6d6ea88f302342f23deef90dcce797c0c274452870426895957d8cd174a",
+    "el-15000": "e63c065757655bec259be48b768bb98b81fa188ce99db8fa3833639ae66d2905",
+    "el-18919": "6e977fb47ee8a77044ad8fd33340d9357fd052028cad103fea447d6737e022c7",
+    "es-15000": "6677aba095643eb3411774c49ab870f3ac4f3998eda0b5801e7f52e00805abae",
+    "es-18919": "ab237783010a811269c88f4f48988bc741ee1da16c8bfc7478b19a52771d82b6",
+    "fa-15000": "3e8df74a5a3104afb1d0a97a3684fb2a427dbd49b753ce172d8378dd3860e72f",
+    "fa-18919": "d578b171abde1519cc0cfbcf78282cf974bf61f399af788e1907f893375af330",
+    "fr-15000": "39ce1a426c2e3266af6ca530692d3ba65b22f2fa1f2b099672cc9e48cb9aa156",
+    "he-15000": "0ef523d23141c85adfdb00e6f4b75182f971786dd89a2fffc9eca50e9ccfbed1",
+    "hi-15000": "1d94bcd8db8d13577ac478e6917865cfc4284adad662985d76f6c003824bab30",
+    "hi-18919": "aff0c1d37a20021e3731ab63f0283d7563d90c7ddd2a192296cadb830e859bce",
+    "id-15000": "0a4343cd80f35d96fd2d40ac9e074419c79dacb40e142d0b391c4051e93c7063",
+    "id-18919": "8eed868021ce63489c37bed3d4e992efa1aa9ea03e2bc874d9a256271d0025fd",
+    "it-15000": "0d0671c4c5ad69505ad1ca7d1faee09ede6bf6e6d7da8722f08491265d7fd14a",
+    "ja-15000": "afc4298cc9b77bfe2fef89bd5718e17ccecf7604bfe8628dbf25728683d56e3b",
+    "ja-18919": "001485c961bc062f8cbdbcb6404da8eea55ee2589590ead1a59932383cc32dd6",
+    "ko-15000": "7b949bb3d6d6752be6764ddc83f20bfa051f30a4ae40aea0cbf93490d0e40a78",
+    "ko-18919": "dd222829d2f7978edbe9167f5ab8d904bcbc33e11a795bddc594c4a50e7ef43b",
+    "ml-15000": "78078fec4731a45140657912c338e8f6b99eee059e34217ee5b106b8fef8b403",
+    "ml-18919": "c8fd405ca2ed29d649636f3345adf7ce03d89c3a6ae933888cacf202a1c9d3f8",
+    "ml-22838": "6a128469cea51a6cc37192eb167d50c825c3313bba5a9d7ef3fd67a78d2e0a1d",
+    "pl-15000": "5b9961824c3bb8921004f46be92da487d2e3a915ff647e698fb645617efd70c8",
+    "pl-18919": "ec6345a8b55e382689e1d0c642e2b921bc1be226780d7f02daf26dbd19cf7640",
+    "pt-15000": "ececa36e7d0a6f3d96cdf539a92e232774e3901b1f2fa8af954d872f11b44dff",
+    "pt-18919": "84d91e050a87aba014f77615c2127723b3435e214e0cdf1052c64a97048364a3",
+    "pt-22838": "a8d69a530be22a419d3120bde90ae4e65af28eb9c3a6f0a6cfaf84a51fa66ced",
+    "ru-15000": "7bb4872c02268c7aba1daa7cfe1a4ee669173639d4632063c762e68526a75bc6",
+    "sw-15000": "42aada5c68078669abd74474080c3a8ffc9bc6943f073b6da6f3a849cf593abc",
+    "sw-18919": "dbb12cf708efeed86901b95ce7744173356ea9a08228ff7a9b67f5b79b6aab5f",
+    "sw-21851": "a6c8743e1622db2eb3b56d6825cdd45b26f454ddb2170fb288a98b84c7495739",
+    "sw-22838": "daf7d6f52abb0791554c0db53664a5a476f0f4269ba21aad751794f2bbf4fe26",
+    "sw-4000": "b3826c85e88c5287f4d97276bc410f0483138ebe6a49df89ce3658a35ec393be",
+    "ta-15000": "afd8b8cfa01fc5277c00576c27de0ccfed9c6fe67ee1b8312d1eabf731dc6617",
+    "ta-18919": "4d24c9596a847df931ad437cb55fa9d9db353a8f9445877062fff58484101347",
+    "te-15000": "37734ad110d8eb64ca82671ac5b8a4972dfe6bf7f4858a6a7c8541c44a52db63",
+    "te-18919": "e67895af379a92765741fe6844f0816e95365d26efa1f616e541cb95a7684b6e",
+    "te-21851": "3e6de064039541c0d94b7aac4fa3aae5dd9d0db68e138e7907a377e58f93ce85",
+    "te-22838": "ccaf0f00b9cd929bb782a7b4cf6c95da196a242af5871f3ae3e18661c3be743f",
+    "te-39702": "3287e033290507510e619ff9e6cdf93e7142ca089256920387981571e4634bbe",
+    "te-4000": "6b824a7246f6f58fed9b48a6148cc7a85d1c7fe663290059c9e67a0c4c2a57fe",
+    "th-15000": "da87b6602651800b349dc859fc5f7ea10bbc19605644650cf72fa83cb5b5150b",
+    "th-18919": "bd5de425356e5f910bd0f0989b6a5853042c5330e442cb0263e986d18c1ab3bb",
+    "tr-15000": "55dbfa702464e4dc2a9a92146376122720c63222ce393b50104d4f270bbf5dec",
+    "tr-18919": "c749ff1cca198914115b04fb9af7f3d2900dd15f1f4e1b59ac9f4469dacfb305",
+    "ur-15000": "495e4ca4b4d62455e56753522d7b2392a808fed598d1dc1ba024e5935dba06f5",
+    "ur-18919": "245cb0f74c95b1a737aba242b23579e9b4fa854e71a3f6e85d6e56f3417bb800",
+    "ur-21851": "d11d5c133f7fb91b5bf5d89a7d6559d730cb20d76c92d6b6b0e277624ef9f5df",
+    "ur-22838": "c7eae7951916b124a9eb38e8db43e3369ca22adb2561bd0e245f69c396fb4692",
+    "ur-39702": "e0a5b65e2597c859ec800f74f8fcdd37fd564a6b25d8f532e294e5336f7fe6a2",
+    "ur-4000": "a03e0d48fe214f6d8fbb384ac8d0833a715efb37ff5eb96be3bf1aa16a6bf907",
+    "vi-15000": "e40b82b65e1065a4503e704a7d6b86d15230e8819ff45821399529b973f9fd20",
+    "vi-18919": "39d93da532439a39b4db1bdf86a40503467b0cf49d63d2f45320661bbdc87783"
+  },
+  "source_snapshot": "Wikimedia Wikipedia, 2023-11-01, train split. Repository revision observed in Hub metadata at collection. Initial rows endpoint fetched without a revision argument. Response SHA-256 hashes identify actual pages; refetch requests specify the observed revision.",
+  "udhr_post_freeze_audit": {
+    "method": "Check every contiguous normalized 128-character UDHR span against the fixed-stride training anchors. No training row selected or removed using this diagnostic.",
+    "overlapping_translation_ids": [],
+    "sha256": "fbe66450b72d671f2faee70f466ab061792bd7127844b06133615453dd5acde0"
+  }
+}

@@ -1,0 +1,2542 @@
+{
+  "71": {
+    "soft": {
+      "prefix": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 648,
+            "triple": 181,
+            "address": 918
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 133,
+            "triple": 21,
+            "address": 406
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 515,
+            "triple": 160,
+            "address": 512
+          },
+          "source": {
+            "rows": 300,
+            "correct": 106,
+            "triple": 19,
+            "address": 213
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 27,
+            "triple": 2,
+            "address": 193
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 215,
+            "triple": 60,
+            "address": 212
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 300,
+            "triple": 100,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 335,
+            "triple": 92,
+            "address": 452
+          },
+          "en": {
+            "rows": 600,
+            "correct": 313,
+            "triple": 89,
+            "address": 466
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 806,
+            "triple": 245,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 206,
+            "triple": 45,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 600,
+            "triple": 200,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 164,
+            "triple": 41,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 42,
+            "triple": 4,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 300,
+            "triple": 100,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 300,
+            "triple": 100,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 387,
+            "triple": 113,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 419,
+            "triple": 132,
+            "address": 600
+          }
+        }
+      },
+      "paraphrase": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 433,
+            "triple": 137,
+            "address": 600
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 133,
+            "triple": 37,
+            "address": 300
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 300,
+            "triple": 100,
+            "address": 300
+          },
+          "source": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 150
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 133,
+            "triple": 37,
+            "address": 150
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 150,
+            "triple": 50,
+            "address": 150
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 150,
+            "triple": 50,
+            "address": 150
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 133,
+            "triple": 37,
+            "address": 150
+          },
+          "en": {
+            "rows": 600,
+            "correct": 300,
+            "triple": 100,
+            "address": 450
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 560,
+            "triple": 173,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 260,
+            "triple": 73,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 300,
+            "triple": 100,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 127,
+            "triple": 36,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 133,
+            "triple": 37,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 150,
+            "triple": 50,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 150,
+            "triple": 50,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 260,
+            "triple": 73,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 300,
+            "triple": 100,
+            "address": 600
+          }
+        }
+      }
+    },
+    "softword": {
+      "prefix": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 243,
+            "triple": 19,
+            "address": 207
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 187,
+            "triple": 19,
+            "address": 207
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 56,
+            "triple": 0,
+            "address": 0
+          },
+          "source": {
+            "rows": 300,
+            "correct": 84,
+            "triple": 7,
+            "address": 91
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 103,
+            "triple": 12,
+            "address": 116
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 21,
+            "triple": 0,
+            "address": 0
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 35,
+            "triple": 0,
+            "address": 0
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 110,
+            "triple": 6,
+            "address": 101
+          },
+          "en": {
+            "rows": 600,
+            "correct": 133,
+            "triple": 13,
+            "address": 106
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 447,
+            "triple": 98,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 380,
+            "triple": 94,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 67,
+            "triple": 4,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 193,
+            "triple": 49,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 187,
+            "triple": 45,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 41,
+            "triple": 4,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 26,
+            "triple": 0,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 187,
+            "triple": 40,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 260,
+            "triple": 58,
+            "address": 600
+          }
+        }
+      },
+      "paraphrase": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 130,
+            "triple": 5,
+            "address": 182
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 90,
+            "triple": 5,
+            "address": 159
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 40,
+            "triple": 0,
+            "address": 23
+          },
+          "source": {
+            "rows": 300,
+            "correct": 16,
+            "triple": 0,
+            "address": 18
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 74,
+            "triple": 5,
+            "address": 141
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 20,
+            "triple": 0,
+            "address": 0
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 20,
+            "triple": 0,
+            "address": 23
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 90,
+            "triple": 5,
+            "address": 133
+          },
+          "en": {
+            "rows": 600,
+            "correct": 40,
+            "triple": 0,
+            "address": 49
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 238,
+            "triple": 44,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 179,
+            "triple": 38,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 59,
+            "triple": 6,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 64,
+            "triple": 12,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 115,
+            "triple": 26,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 46,
+            "triple": 6,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 13,
+            "triple": 0,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 175,
+            "triple": 38,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 63,
+            "triple": 6,
+            "address": 600
+          }
+        }
+      }
+    },
+    "guided": {
+      "prefix": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 951,
+            "triple": 289,
+            "address": 1149
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 370,
+            "triple": 99,
+            "address": 557
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 581,
+            "triple": 190,
+            "address": 592
+          },
+          "source": {
+            "rows": 300,
+            "correct": 199,
+            "triple": 56,
+            "address": 266
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 171,
+            "triple": 43,
+            "address": 291
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 281,
+            "triple": 90,
+            "address": 292
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 300,
+            "triple": 100,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 413,
+            "triple": 124,
+            "address": 568
+          },
+          "en": {
+            "rows": 600,
+            "correct": 538,
+            "triple": 165,
+            "address": 581
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 975,
+            "triple": 296,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 388,
+            "triple": 104,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 587,
+            "triple": 192,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 210,
+            "triple": 58,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 178,
+            "triple": 46,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 287,
+            "triple": 92,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 300,
+            "triple": 100,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 425,
+            "triple": 126,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 550,
+            "triple": 170,
+            "address": 600
+          }
+        }
+      },
+      "paraphrase": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 432,
+            "triple": 117,
+            "address": 602
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 254,
+            "triple": 66,
+            "address": 275
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 178,
+            "triple": 51,
+            "address": 327
+          },
+          "source": {
+            "rows": 300,
+            "correct": 26,
+            "triple": 0,
+            "address": 32
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 228,
+            "triple": 66,
+            "address": 243
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 150,
+            "triple": 50,
+            "address": 294
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 28,
+            "triple": 1,
+            "address": 33
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 85,
+            "triple": 16,
+            "address": 249
+          },
+          "en": {
+            "rows": 600,
+            "correct": 347,
+            "triple": 101,
+            "address": 353
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 822,
+            "triple": 251,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 560,
+            "triple": 173,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 262,
+            "triple": 78,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 277,
+            "triple": 86,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 283,
+            "triple": 87,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 150,
+            "triple": 50,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 112,
+            "triple": 28,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 262,
+            "triple": 75,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 560,
+            "triple": 176,
+            "address": 600
+          }
+        }
+      }
+    },
+    "word": {
+      "prefix": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 197,
+            "triple": 38,
+            "address": 699
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 148,
+            "triple": 38,
+            "address": 170
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 49,
+            "triple": 0,
+            "address": 529
+          },
+          "source": {
+            "rows": 300,
+            "correct": 144,
+            "triple": 38,
+            "address": 160
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 4,
+            "triple": 0,
+            "address": 10
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 22,
+            "triple": 0,
+            "address": 235
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 27,
+            "triple": 0,
+            "address": 294
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 76,
+            "triple": 11,
+            "address": 319
+          },
+          "en": {
+            "rows": 600,
+            "correct": 121,
+            "triple": 27,
+            "address": 380
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 585,
+            "triple": 159,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 535,
+            "triple": 158,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 50,
+            "triple": 1,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 275,
+            "triple": 85,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 260,
+            "triple": 73,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 23,
+            "triple": 1,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 27,
+            "triple": 0,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 254,
+            "triple": 61,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 331,
+            "triple": 98,
+            "address": 600
+          }
+        }
+      },
+      "paraphrase": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 103,
+            "triple": 0,
+            "address": 956
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 53,
+            "triple": 0,
+            "address": 368
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 50,
+            "triple": 0,
+            "address": 588
+          },
+          "source": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 53,
+            "triple": 0,
+            "address": 68
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 26,
+            "triple": 0,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 24,
+            "triple": 0,
+            "address": 288
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 63,
+            "triple": 0,
+            "address": 506
+          },
+          "en": {
+            "rows": 600,
+            "correct": 40,
+            "triple": 0,
+            "address": 450
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 183,
+            "triple": 37,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 133,
+            "triple": 37,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 50,
+            "triple": 0,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 133,
+            "triple": 37,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 26,
+            "triple": 0,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 24,
+            "triple": 0,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 143,
+            "triple": 37,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 40,
+            "triple": 0,
+            "address": 600
+          }
+        }
+      }
+    },
+    "learn": {
+      "prefix": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 61,
+            "triple": 3,
+            "address": 70
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": 34
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 61,
+            "triple": 3,
+            "address": 36
+          },
+          "source": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 21
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 13
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 27,
+            "triple": 0,
+            "address": 21
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 34,
+            "triple": 3,
+            "address": 15
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 27,
+            "triple": 3,
+            "address": 67
+          },
+          "en": {
+            "rows": 600,
+            "correct": 34,
+            "triple": 0,
+            "address": 3
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 276,
+            "triple": 69,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 276,
+            "triple": 69,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 97,
+            "triple": 17,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 179,
+            "triple": 52,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 163,
+            "triple": 50,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 113,
+            "triple": 19,
+            "address": 600
+          }
+        }
+      },
+      "paraphrase": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 78,
+            "triple": 9,
+            "address": 411
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": 182
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 78,
+            "triple": 9,
+            "address": 229
+          },
+          "source": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 119
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 63
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 56,
+            "triple": 8,
+            "address": 119
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 22,
+            "triple": 1,
+            "address": 110
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": 184
+          },
+          "en": {
+            "rows": 600,
+            "correct": 78,
+            "triple": 9,
+            "address": 227
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 135,
+            "triple": 29,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 135,
+            "triple": 29,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 80,
+            "triple": 16,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 55,
+            "triple": 13,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 135,
+            "triple": 29,
+            "address": 600
+          }
+        }
+      }
+    },
+    "B": {
+      "prefix": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 48,
+            "triple": 0,
+            "address": null
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": null
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 48,
+            "triple": 0,
+            "address": null
+          },
+          "source": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": null
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": null
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 22,
+            "triple": 0,
+            "address": null
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 26,
+            "triple": 0,
+            "address": null
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 13,
+            "triple": 0,
+            "address": null
+          },
+          "en": {
+            "rows": 600,
+            "correct": 35,
+            "triple": 0,
+            "address": null
+          }
+        }
+      },
+      "paraphrase": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 35,
+            "triple": 0,
+            "address": null
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": null
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 35,
+            "triple": 0,
+            "address": null
+          },
+          "source": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": null
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": null
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 22,
+            "triple": 0,
+            "address": null
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 13,
+            "triple": 0,
+            "address": null
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": null
+          },
+          "en": {
+            "rows": 600,
+            "correct": 35,
+            "triple": 0,
+            "address": null
+          }
+        }
+      }
+    }
+  },
+  "173": {
+    "soft": {
+      "prefix": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 508,
+            "triple": 141,
+            "address": 630
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 154,
+            "triple": 33,
+            "address": 233
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 354,
+            "triple": 108,
+            "address": 397
+          },
+          "source": {
+            "rows": 300,
+            "correct": 154,
+            "triple": 33,
+            "address": 233
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 0
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 136,
+            "triple": 38,
+            "address": 179
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 218,
+            "triple": 70,
+            "address": 218
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 298,
+            "triple": 84,
+            "address": 354
+          },
+          "en": {
+            "rows": 600,
+            "correct": 210,
+            "triple": 57,
+            "address": 276
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 695,
+            "triple": 199,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 186,
+            "triple": 35,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 509,
+            "triple": 164,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 177,
+            "triple": 35,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 9,
+            "triple": 0,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 209,
+            "triple": 64,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 300,
+            "triple": 100,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 361,
+            "triple": 103,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 334,
+            "triple": 96,
+            "address": 600
+          }
+        }
+      },
+      "paraphrase": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 343,
+            "triple": 102,
+            "address": 750
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 43,
+            "triple": 2,
+            "address": 300
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 300,
+            "triple": 100,
+            "address": 450
+          },
+          "source": {
+            "rows": 300,
+            "correct": 43,
+            "triple": 2,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 0
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 150,
+            "triple": 50,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 150,
+            "triple": 50,
+            "address": 150
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 43,
+            "triple": 2,
+            "address": 300
+          },
+          "en": {
+            "rows": 600,
+            "correct": 300,
+            "triple": 100,
+            "address": 450
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 391,
+            "triple": 105,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 91,
+            "triple": 5,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 300,
+            "triple": 100,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 43,
+            "triple": 2,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 48,
+            "triple": 3,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 150,
+            "triple": 50,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 150,
+            "triple": 50,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 50,
+            "triple": 2,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 341,
+            "triple": 103,
+            "address": 600
+          }
+        }
+      }
+    },
+    "softword": {
+      "prefix": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 203,
+            "triple": 4,
+            "address": 323
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 151,
+            "triple": 4,
+            "address": 257
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 52,
+            "triple": 0,
+            "address": 66
+          },
+          "source": {
+            "rows": 300,
+            "correct": 73,
+            "triple": 2,
+            "address": 115
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 78,
+            "triple": 2,
+            "address": 142
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 21,
+            "triple": 0,
+            "address": 66
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 31,
+            "triple": 0,
+            "address": 0
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 99,
+            "triple": 2,
+            "address": 212
+          },
+          "en": {
+            "rows": 600,
+            "correct": 104,
+            "triple": 2,
+            "address": 111
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 460,
+            "triple": 107,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 400,
+            "triple": 105,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 60,
+            "triple": 2,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 200,
+            "triple": 53,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 200,
+            "triple": 52,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 26,
+            "triple": 2,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 34,
+            "triple": 0,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 157,
+            "triple": 35,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 303,
+            "triple": 72,
+            "address": 600
+          }
+        }
+      },
+      "paraphrase": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 202,
+            "triple": 11,
+            "address": 352
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 162,
+            "triple": 11,
+            "address": 299
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 40,
+            "triple": 0,
+            "address": 53
+          },
+          "source": {
+            "rows": 300,
+            "correct": 55,
+            "triple": 3,
+            "address": 135
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 107,
+            "triple": 8,
+            "address": 164
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 22,
+            "triple": 0,
+            "address": 53
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 18,
+            "triple": 0,
+            "address": 0
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 74,
+            "triple": 7,
+            "address": 202
+          },
+          "en": {
+            "rows": 600,
+            "correct": 128,
+            "triple": 4,
+            "address": 150
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 371,
+            "triple": 83,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 328,
+            "triple": 83,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 43,
+            "triple": 0,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 120,
+            "triple": 31,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 208,
+            "triple": 52,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 22,
+            "triple": 0,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 21,
+            "triple": 0,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 113,
+            "triple": 26,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 258,
+            "triple": 57,
+            "address": 600
+          }
+        }
+      }
+    },
+    "guided": {
+      "prefix": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 771,
+            "triple": 229,
+            "address": 896
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 197,
+            "triple": 44,
+            "address": 322
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 574,
+            "triple": 185,
+            "address": 574
+          },
+          "source": {
+            "rows": 300,
+            "correct": 179,
+            "triple": 43,
+            "address": 293
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 18,
+            "triple": 1,
+            "address": 29
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 286,
+            "triple": 91,
+            "address": 286
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 288,
+            "triple": 94,
+            "address": 288
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 345,
+            "triple": 97,
+            "address": 450
+          },
+          "en": {
+            "rows": 600,
+            "correct": 426,
+            "triple": 132,
+            "address": 446
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 985,
+            "triple": 298,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 385,
+            "triple": 98,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 600,
+            "triple": 200,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 185,
+            "triple": 45,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 200,
+            "triple": 53,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 300,
+            "triple": 100,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 300,
+            "triple": 100,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 427,
+            "triple": 123,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 558,
+            "triple": 175,
+            "address": 600
+          }
+        }
+      },
+      "paraphrase": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 345,
+            "triple": 83,
+            "address": 617
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 154,
+            "triple": 28,
+            "address": 342
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 191,
+            "triple": 55,
+            "address": 275
+          },
+          "source": {
+            "rows": 300,
+            "correct": 99,
+            "triple": 27,
+            "address": 270
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 55,
+            "triple": 1,
+            "address": 72
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 191,
+            "triple": 55,
+            "address": 275
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 0
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 195,
+            "triple": 33,
+            "address": 317
+          },
+          "en": {
+            "rows": 600,
+            "correct": 150,
+            "triple": 50,
+            "address": 300
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 580,
+            "triple": 170,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 238,
+            "triple": 65,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 342,
+            "triple": 105,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 108,
+            "triple": 30,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 130,
+            "triple": 35,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 192,
+            "triple": 55,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 150,
+            "triple": 50,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 280,
+            "triple": 70,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 300,
+            "triple": 100,
+            "address": 600
+          }
+        }
+      }
+    },
+    "word": {
+      "prefix": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 186,
+            "triple": 24,
+            "address": 702
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 143,
+            "triple": 24,
+            "address": 279
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 43,
+            "triple": 0,
+            "address": 423
+          },
+          "source": {
+            "rows": 300,
+            "correct": 125,
+            "triple": 23,
+            "address": 252
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 18,
+            "triple": 1,
+            "address": 27
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 12,
+            "triple": 0,
+            "address": 223
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 31,
+            "triple": 0,
+            "address": 200
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 81,
+            "triple": 12,
+            "address": 352
+          },
+          "en": {
+            "rows": 600,
+            "correct": 105,
+            "triple": 12,
+            "address": 350
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 258,
+            "triple": 36,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 216,
+            "triple": 36,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 42,
+            "triple": 0,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 134,
+            "triple": 24,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 82,
+            "triple": 12,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 11,
+            "triple": 0,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 31,
+            "triple": 0,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 123,
+            "triple": 19,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 135,
+            "triple": 17,
+            "address": 600
+          }
+        }
+      },
+      "paraphrase": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 139,
+            "triple": 12,
+            "address": 514
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 111,
+            "triple": 12,
+            "address": 302
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 28,
+            "triple": 0,
+            "address": 212
+          },
+          "source": {
+            "rows": 300,
+            "correct": 23,
+            "triple": 0,
+            "address": 207
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 88,
+            "triple": 12,
+            "address": 95
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 22,
+            "triple": 0,
+            "address": 212
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 6,
+            "triple": 0,
+            "address": 0
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 117,
+            "triple": 12,
+            "address": 214
+          },
+          "en": {
+            "rows": 600,
+            "correct": 22,
+            "triple": 0,
+            "address": 300
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 274,
+            "triple": 72,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 251,
+            "triple": 72,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 23,
+            "triple": 0,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 112,
+            "triple": 29,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 139,
+            "triple": 43,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 22,
+            "triple": 0,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 1,
+            "triple": 0,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 252,
+            "triple": 72,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 22,
+            "triple": 0,
+            "address": 600
+          }
+        }
+      }
+    },
+    "learn": {
+      "prefix": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 152,
+            "triple": 39,
+            "address": 265
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": 117
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 152,
+            "triple": 39,
+            "address": 148
+          },
+          "source": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 109
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 8
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 99,
+            "triple": 31,
+            "address": 109
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 53,
+            "triple": 8,
+            "address": 39
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 41,
+            "triple": 8,
+            "address": 39
+          },
+          "en": {
+            "rows": 600,
+            "correct": 111,
+            "triple": 31,
+            "address": 226
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 330,
+            "triple": 102,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 330,
+            "triple": 102,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 135,
+            "triple": 44,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 195,
+            "triple": 58,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 150,
+            "triple": 50,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 180,
+            "triple": 52,
+            "address": 600
+          }
+        }
+      },
+      "paraphrase": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 18,
+            "triple": 0,
+            "address": 228
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": 114
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 18,
+            "triple": 0,
+            "address": 114
+          },
+          "source": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 114
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 0
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 6,
+            "triple": 0,
+            "address": 114
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 12,
+            "triple": 0,
+            "address": 0
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": 0
+          },
+          "en": {
+            "rows": 600,
+            "correct": 18,
+            "triple": 0,
+            "address": 228
+          }
+        },
+        "oracle": {
+          "all": {
+            "rows": 1200,
+            "correct": 56,
+            "triple": 9,
+            "address": 1200
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": 600
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 56,
+            "triple": 9,
+            "address": 600
+          },
+          "source": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 300
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": 300
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 8,
+            "triple": 1,
+            "address": 300
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 48,
+            "triple": 8,
+            "address": 300
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": 600
+          },
+          "en": {
+            "rows": 600,
+            "correct": 56,
+            "triple": 9,
+            "address": 600
+          }
+        }
+      }
+    },
+    "B": {
+      "prefix": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 53,
+            "triple": 0,
+            "address": null
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": null
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 53,
+            "triple": 0,
+            "address": null
+          },
+          "source": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": null
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": null
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 22,
+            "triple": 0,
+            "address": null
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 31,
+            "triple": 0,
+            "address": null
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 19,
+            "triple": 0,
+            "address": null
+          },
+          "en": {
+            "rows": 600,
+            "correct": 34,
+            "triple": 0,
+            "address": null
+          }
+        }
+      },
+      "paraphrase": {
+        "own": {
+          "all": {
+            "rows": 1200,
+            "correct": 34,
+            "triple": 0,
+            "address": null
+          },
+          "whole": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": null
+          },
+          "inside": {
+            "rows": 600,
+            "correct": 34,
+            "triple": 0,
+            "address": null
+          },
+          "source": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": null
+          },
+          "destination": {
+            "rows": 300,
+            "correct": 0,
+            "triple": 0,
+            "address": null
+          },
+          "source_char": {
+            "rows": 300,
+            "correct": 22,
+            "triple": 0,
+            "address": null
+          },
+          "code_char": {
+            "rows": 300,
+            "correct": 12,
+            "triple": 0,
+            "address": null
+          },
+          "zh": {
+            "rows": 600,
+            "correct": 0,
+            "triple": 0,
+            "address": null
+          },
+          "en": {
+            "rows": 600,
+            "correct": 34,
+            "triple": 0,
+            "address": null
+          }
+        }
+      }
+    }
+  }
+}

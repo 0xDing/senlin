@@ -1,0 +1,160 @@
+{
+  "sources": {
+    "en": {
+      "repo": "HuggingFaceTB/smollm-corpus",
+      "revision": "3ba9d605774198c5868892d7a8deda78031a781f",
+      "path": "fineweb-edu-dedup/train-00001-of-00234.parquet",
+      "size": 2409781018,
+      "sha256": "042c3142b34e287b9e010f0caec83a0e5325a7332559de26229a4e83da9c3eea",
+      "license": "ODC-By-1.0 dataset compilation; original web content retains its source rights",
+      "kind": "natural web pages, FineWeb-Edu-Dedup"
+    },
+    "zh": {
+      "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.zh/train-00002-of-00006.parquet",
+      "sha256": "ec8f6c0dd1418b8fcd454278fb4f2bc7cd0ce8312f29c80b672533942601338f"
+    },
+    "code": {
+      "sphinx/8.1.3": {
+        "url": "https://files.pythonhosted.org/packages/6f/6d/be0b61178fe2cdcb67e2a92fc9ebb488e3c51c4f74a36a7824c0adf23425/sphinx-8.1.3.tar.gz",
+        "sha256": "43c1911eecb0d3e161ad78611bc905d1ad0e523e4ddc202a58a821773dc4c927",
+        "split": "train"
+      },
+      "mypy/1.14.1": {
+        "url": "https://files.pythonhosted.org/packages/b9/eb/2c92d8ea1e684440f54fa49ac5d9a5f19967b7b472a281f419e69a8d228e/mypy-1.14.1.tar.gz",
+        "sha256": "7ec88144fe9b510e8475ec2f5f251992690fcf89ccb4500b214b4226abcd32d6",
+        "split": "train"
+      },
+      "pylint/3.3.3": {
+        "url": "https://files.pythonhosted.org/packages/17/fd/e9a739afac274a39596bbe562e9d966db6f3917fdb2bd7322ffc56da0ba2/pylint-3.3.3.tar.gz",
+        "sha256": "07c607523b17e6d16e2ae0d7ef59602e332caa762af64203c24b41c27139f36a",
+        "split": "train"
+      },
+      "pip/25.0": {
+        "url": "https://files.pythonhosted.org/packages/47/3e/68beeeeb306ea20ffd30b3ed993f531d16cd884ec4f60c9b1e238f69f2af/pip-25.0.tar.gz",
+        "sha256": "8e0a97f7b4c47ae4a494560da84775e9e2f671d415d8d828e052efefb206b30b",
+        "split": "train"
+      },
+      "openpyxl/3.1.5": {
+        "url": "https://files.pythonhosted.org/packages/3d/f9/88d94a75de065ea32619465d2f77b29a0469500e99012523b91cc4141cd1/openpyxl-3.1.5.tar.gz",
+        "sha256": "cf0e3cf56142039133628b5acffe8ef0c12bc902d2aadd3e0fe5878dc08d1050",
+        "split": "train"
+      },
+      "alembic/1.14.0": {
+        "url": "https://files.pythonhosted.org/packages/00/1e/8cb8900ba1b6360431e46fb7a89922916d3a1b017a8908a7c0499cc7e5f6/alembic-1.14.0.tar.gz",
+        "sha256": "b00892b53b3642d0b8dbedba234dbf1924b69be83a9a769d5a624b01094e304b",
+        "split": "train"
+      },
+      "babel/2.16.0": {
+        "url": "https://files.pythonhosted.org/packages/2a/74/f1bc80f23eeba13393b7222b11d95ca3af2c1e28edca18af487137eefed9/babel-2.16.0.tar.gz",
+        "sha256": "d1f3554ca26605fe173f3de0c65f750f5a42f924499bf134de6423582298e316",
+        "split": "train"
+      },
+      "sqlglot/26.0.0": {
+        "url": "https://files.pythonhosted.org/packages/fc/9a/a815124044d598b7f6174be176f379eccd9d583e3130594c381fdfb5736f/sqlglot-26.0.0.tar.gz",
+        "sha256": "eb4470e8b3aa2cff1a4ecca4cfe36658e9797ab82416e566abe12672195e1ab8",
+        "split": "train"
+      },
+      "ansible-core/2.18.2": {
+        "url": "https://files.pythonhosted.org/packages/c5/07/ccf2e5ac2f43677fb83b3cee6975d9adda42efda9362b1f15faa189d6a03/ansible_core-2.18.2.tar.gz",
+        "sha256": "725b047d35942304eb322eb934b98cc5442ac3f49d33827d97171c238c4b69b9",
+        "split": "train"
+      },
+      "werkzeug/3.1.3": {
+        "url": "https://files.pythonhosted.org/packages/9f/69/83029f1f6300c5fb2471d621ab06f6ec6b3324685a2ce0f9777fd4a8b71e/werkzeug-3.1.3.tar.gz",
+        "sha256": "60723ce945c19328679790e3282cc758aa4a6040e4bb330f53d30fa546d44746",
+        "split": "dev"
+      },
+      "tornado/6.4.2": {
+        "url": "https://files.pythonhosted.org/packages/59/45/a0daf161f7d6f36c3ea5fc0c2de619746cc3dd4c76402e9db545bd920f63/tornado-6.4.2.tar.gz",
+        "sha256": "92bad5b4746e9879fd7bf1eb21dce4e3fc5128d71601f80005afa39237ad620b",
+        "split": "test"
+      },
+      "urllib3/2.3.0": {
+        "url": "https://files.pythonhosted.org/packages/aa/63/e53da845320b757bf29ef6a9062f5c669fe997973f966045cb019c3f4b66/urllib3-2.3.0.tar.gz",
+        "sha256": "f8c5449b3cf0861679ce7e0503c7b44b5ec981bec0d1d3795a07f1ba96f0204d",
+        "split": "test"
+      }
+    }
+  },
+  "excluded": {
+    "runs/semantic-composition/legacy-fixture/train.jsonl": "bd625dd4b83512329e2b1183a51e25257fae1b87db9ffb454aae29b0f5253d59",
+    "runs/semantic-composition/train.json": "54fea94fc97c4e20e9fde207db6a66a72e3eeeb569a0c16aa28beb9f03af60a1",
+    "runs/semantic-composition/legacy-fixture/dev.jsonl": "531fe9f018876078f61664eb9ebf4c09c86bb94b518008a9cba8116d5455ad3e",
+    "runs/semantic-composition/dev.json": "ac145c72214ddc14f39847a5f0719018e525321a9d4ba1bd1afc99ecaf1e9904",
+    "runs/semantic-composition/legacy-fixture/test.jsonl": "b000a69066f0a15d231857c6d6fe4b476d412e2c1052bab68d032a60c4022a1e",
+    "runs/semantic-composition/test.json": "3ea750e3f37a6f45b411f9e807ef34af5b577ab9c438ca29f354542ee002299d"
+  },
+  "partition": "Python release by project, English by hostname, Chinese by article ID",
+  "dedup": "Reject repeated IDs and normalized shared spans of at least 191 code points, including archived fixtures",
+  "splits": {
+    "train": {
+      "sha256": "bf76f082acfd02263f85c57aee3aaec11ab413bdd70cac602dd7c216904ca51c",
+      "zh": {
+        "documents": 2088,
+        "scalars": 5196105,
+        "windows_512": 9217,
+        "script_markers": {
+          "traditional_only": 630,
+          "simplified_only": 514,
+          "both": 944
+        }
+      },
+      "en": {
+        "documents": 1221,
+        "scalars": 5033318,
+        "windows_512": 9218
+      },
+      "code": {
+        "documents": 461,
+        "scalars": 4835518,
+        "windows_512": 9217
+      }
+    },
+    "dev": {
+      "sha256": "dbe01cf5cba4a897f9ad3f0c8ca39d3084891ebc80ed47fc66b965a5262c3a0f",
+      "zh": {
+        "documents": 117,
+        "scalars": 288913,
+        "windows_512": 515,
+        "script_markers": {
+          "both": 62,
+          "traditional_only": 33,
+          "simplified_only": 22
+        }
+      },
+      "en": {
+        "documents": 73,
+        "scalars": 292210,
+        "windows_512": 532
+      },
+      "code": {
+        "documents": 21,
+        "scalars": 296430,
+        "windows_512": 568
+      }
+    },
+    "test": {
+      "sha256": "af6d94a0cead095cc185ddf73832732bc5be86598a4d942657f6fd47641c4379",
+      "zh": {
+        "documents": 115,
+        "scalars": 289190,
+        "windows_512": 514,
+        "script_markers": {
+          "simplified_only": 22,
+          "both": 50,
+          "traditional_only": 43
+        }
+      },
+      "en": {
+        "documents": 63,
+        "scalars": 280287,
+        "windows_512": 516
+      },
+      "code": {
+        "documents": 16,
+        "scalars": 282718,
+        "windows_512": 543
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+[package]
+name = "senlin-tokenizer-rs"
+version = "0.4.0"
+edition = "2021"
+rust-version = "1.88"
+description = "Senlin experimental lossless Unicode Unigram tokenizer"
+publish = false
+
+[lib]
+name = "senlin_tokenizer_rs"
+crate-type = ["rlib", "cdylib"]
+
+[features]
+python = ["dep:pyo3", "dep:numpy"]
+
+[dependencies]
+pyo3 = { version = "0.30", features = ["abi3-py312"], optional = true }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.11"
+daachorse = "5.1"
+thiserror = "2"
+clap = { version = "4.5", features = ["derive"] }
+hex-literal = "1"
+numpy = { version = "0.30", optional = true }
+rayon = "1.12"
+tempfile = "3"
+tokenizers = { version = "0.23", default-features = false, features = ["fancy-regex", "esaxx_fast"] }
+unicode-general-category = "1"

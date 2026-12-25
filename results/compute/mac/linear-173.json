@@ -1,0 +1,110 @@
+{
+  "train_types": 24662,
+  "test_types": 622,
+  "covered": 597,
+  "classes": 1896,
+  "seed": 173,
+  "method": "One row per distinct multi-scalar input type. Fit centered ridge regression to second Unicode scalar ID (regularizer 0.1 times mean diagonal); normalize columns before scoring. Ignore test types where that target never occurs in the training labels. Includes spaces and punctuation. Pretraining exposure defined by token ID, not substring. This is a diagnostic given a token, not NTP generation.",
+  "B": {
+    "initial": {
+      "correct": 0,
+      "n": 597,
+      "han": {
+        "correct": 0,
+        "n": 219
+      },
+      "ascii_letters": {
+        "correct": 0,
+        "n": 233
+      },
+      "numeric": {
+        "correct": 0,
+        "n": 14
+      }
+    },
+    "trained": {
+      "correct": 0,
+      "n": 597,
+      "han": {
+        "correct": 0,
+        "n": 219
+      },
+      "ascii_letters": {
+        "correct": 0,
+        "n": 233
+      },
+      "numeric": {
+        "correct": 0,
+        "n": 14
+      }
+    }
+  },
+  "S": {
+    "initial": {
+      "correct": 590,
+      "n": 597,
+      "han": {
+        "correct": 213,
+        "n": 219
+      },
+      "ascii_letters": {
+        "correct": 233,
+        "n": 233
+      },
+      "numeric": {
+        "correct": 14,
+        "n": 14
+      }
+    },
+    "trained": {
+      "correct": 589,
+      "n": 597,
+      "han": {
+        "correct": 212,
+        "n": 219
+      },
+      "ascii_letters": {
+        "correct": 233,
+        "n": 233
+      },
+      "numeric": {
+        "correct": 14,
+        "n": 14
+      }
+    }
+  },
+  "P": {
+    "initial": {
+      "correct": 2,
+      "n": 597,
+      "han": {
+        "correct": 0,
+        "n": 219
+      },
+      "ascii_letters": {
+        "correct": 2,
+        "n": 233
+      },
+      "numeric": {
+        "correct": 0,
+        "n": 14
+      }
+    },
+    "trained": {
+      "correct": 1,
+      "n": 597,
+      "han": {
+        "correct": 0,
+        "n": 219
+      },
+      "ascii_letters": {
+        "correct": 1,
+        "n": 233
+      },
+      "numeric": {
+        "correct": 0,
+        "n": 14
+      }
+    }
+  }
+}

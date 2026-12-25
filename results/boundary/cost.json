@@ -1,0 +1,67 @@
+{
+  "script": "e7b2099e5ca42cbb046119c4410632fab3e107f94c7e42c06437662355da98f6",
+  "codec": "89b129c92700ece30c0b406c74049f2b11d002d3710c08168d7fcd788ca38fc0",
+  "inventory": "f98e6500b38e52341f77257b210727169501c086533229733edb1bac36d8dfd5",
+  "bpe": "9eaecb9770d8bf738111107c27871c1f128d53c142a1b1cb20f56280b5209b94",
+  "method": "One warmup and five alternating passes, every 128th training block. Median Unicode scalars per second. One text at a time, in process, Python list of integer IDs, no initialization or batches. Different implementation languages. Utilization counts all original fit blocks.",
+  "sample": 247549,
+  "blocks": 128922,
+  "scalars": 31871164,
+  "arms": {
+    "candidate": {
+      "tokens": 11495971,
+      "used": 67695,
+      "zero": 62037,
+      "fewer_than_10_including_zero": 66581,
+      "rates": {
+        "encode": [
+          1563935.0324247344,
+          1642892.3923118212,
+          1614326.3631323064,
+          1663524.3284463063,
+          1609361.6359318446
+        ],
+        "decode": [
+          40882963.50729334,
+          42260657.57123279,
+          42075722.42613979,
+          42769047.94149395,
+          41697309.30252926
+        ]
+      },
+      "median": {
+        "encode": 1614326.3631323064,
+        "decode": 42075722.42613979
+      },
+      "used_fallback": 0,
+      "used_single": 11593,
+      "used_multi": 56102
+    },
+    "bpe": {
+      "tokens": 11336241,
+      "used": 128371,
+      "zero": 1361,
+      "fewer_than_10_including_zero": 14065,
+      "rates": {
+        "encode": [
+          4721728.177911378,
+          4434062.1392657235,
+          4772524.522020154,
+          4535294.144778442,
+          4811951.082699904
+        ],
+        "decode": [
+          36062669.5163026,
+          35726226.51970947,
+          36139654.8754534,
+          35651627.21257192,
+          35989635.96773665
+        ]
+      },
+      "median": {
+        "encode": 4721728.177911378,
+        "decode": 35989635.96773665
+      }
+    }
+  }
+}

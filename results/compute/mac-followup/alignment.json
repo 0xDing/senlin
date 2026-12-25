@@ -1,0 +1,455 @@
+{
+  "method": "Independent 500M-class models. Seed 71, first synchronized training step on a single raw span. Changing only the padding alignment. Coverage does not reproduce optimizer history or multi-model memory pressure.",
+  "rows": [
+    {
+      "source": 11,
+      "codec": "bpe",
+      "arm": "learned",
+      "multiple": 8,
+      "width": 168,
+      "loss": 12.086564064025879,
+      "norm": 38.89178466796875,
+      "finite": true
+    },
+    {
+      "source": 11,
+      "codec": "bpe",
+      "arm": "learned",
+      "multiple": 32,
+      "width": 192,
+      "loss": 12.086564064025879,
+      "norm": 51.732269287109375,
+      "finite": true
+    },
+    {
+      "source": 11,
+      "codec": "bpe",
+      "arm": "learned",
+      "multiple": 64,
+      "width": 192,
+      "loss": 12.086564064025879,
+      "norm": 51.732269287109375,
+      "finite": true
+    },
+    {
+      "source": 11,
+      "codec": "bpe",
+      "arm": "A",
+      "multiple": 8,
+      "width": 168,
+      "loss": 12.05444622039795,
+      "norm": 42.12067794799805,
+      "finite": true
+    },
+    {
+      "source": 11,
+      "codec": "bpe",
+      "arm": "A",
+      "multiple": 32,
+      "width": 192,
+      "loss": 12.05444622039795,
+      "norm": 56.53960418701172,
+      "finite": true
+    },
+    {
+      "source": 11,
+      "codec": "bpe",
+      "arm": "A",
+      "multiple": 64,
+      "width": 192,
+      "loss": 12.05444622039795,
+      "norm": 56.53960418701172,
+      "finite": true
+    },
+    {
+      "source": 11,
+      "codec": "uni",
+      "arm": "B",
+      "multiple": 8,
+      "width": 200,
+      "loss": 11.872355461120605,
+      "norm": 31.655229568481445,
+      "finite": true
+    },
+    {
+      "source": 11,
+      "codec": "uni",
+      "arm": "B",
+      "multiple": 32,
+      "width": 224,
+      "loss": 11.872355461120605,
+      "norm": 41.75304412841797,
+      "finite": true
+    },
+    {
+      "source": 11,
+      "codec": "uni",
+      "arm": "B",
+      "multiple": 64,
+      "width": 256,
+      "loss": 11.872355461120605,
+      "norm": 41.75304412841797,
+      "finite": true
+    },
+    {
+      "source": 11,
+      "codec": "uni",
+      "arm": "S",
+      "multiple": 8,
+      "width": 200,
+      "loss": 11.931129455566406,
+      "norm": 33.865882873535156,
+      "finite": true
+    },
+    {
+      "source": 11,
+      "codec": "uni",
+      "arm": "S",
+      "multiple": 32,
+      "width": 224,
+      "loss": 11.931129455566406,
+      "norm": 44.79768753051758,
+      "finite": true
+    },
+    {
+      "source": 11,
+      "codec": "uni",
+      "arm": "S",
+      "multiple": 64,
+      "width": 256,
+      "loss": 11.931129455566406,
+      "norm": 44.79768753051758,
+      "finite": true
+    },
+    {
+      "source": 11,
+      "codec": "uni",
+      "arm": "learned",
+      "multiple": 8,
+      "width": 200,
+      "loss": 11.903565406799316,
+      "norm": 30.640460968017578,
+      "finite": true
+    },
+    {
+      "source": 11,
+      "codec": "uni",
+      "arm": "learned",
+      "multiple": 32,
+      "width": 224,
+      "loss": 11.903565406799316,
+      "norm": 39.321800231933594,
+      "finite": true
+    },
+    {
+      "source": 11,
+      "codec": "uni",
+      "arm": "learned",
+      "multiple": 64,
+      "width": 256,
+      "loss": 11.903565406799316,
+      "norm": 40.3432731628418,
+      "finite": true
+    },
+    {
+      "source": 13,
+      "codec": "bpe",
+      "arm": "learned",
+      "multiple": 8,
+      "width": 200,
+      "loss": 12.101117134094238,
+      "norm": 38.02156448364258,
+      "finite": true
+    },
+    {
+      "source": 13,
+      "codec": "bpe",
+      "arm": "learned",
+      "multiple": 32,
+      "width": 224,
+      "loss": 12.101117134094238,
+      "norm": 49.56971740722656,
+      "finite": true
+    },
+    {
+      "source": 13,
+      "codec": "bpe",
+      "arm": "learned",
+      "multiple": 64,
+      "width": 256,
+      "loss": 12.101117134094238,
+      "norm": 50.831634521484375,
+      "finite": true
+    },
+    {
+      "source": 13,
+      "codec": "bpe",
+      "arm": "A",
+      "multiple": 8,
+      "width": 200,
+      "loss": 12.092981338500977,
+      "norm": 41.953636169433594,
+      "finite": true
+    },
+    {
+      "source": 13,
+      "codec": "bpe",
+      "arm": "A",
+      "multiple": 32,
+      "width": 224,
+      "loss": 12.092981338500977,
+      "norm": 56.37046813964844,
+      "finite": true
+    },
+    {
+      "source": 13,
+      "codec": "bpe",
+      "arm": "A",
+      "multiple": 64,
+      "width": 256,
+      "loss": 12.092981338500977,
+      "norm": 56.37046813964844,
+      "finite": true
+    },
+    {
+      "source": 13,
+      "codec": "uni",
+      "arm": "B",
+      "multiple": 8,
+      "width": 216,
+      "loss": 12.004532814025879,
+      "norm": 37.47169876098633,
+      "finite": true
+    },
+    {
+      "source": 13,
+      "codec": "uni",
+      "arm": "B",
+      "multiple": 32,
+      "width": 224,
+      "loss": 12.004532814025879,
+      "norm": 50.951480865478516,
+      "finite": true
+    },
+    {
+      "source": 13,
+      "codec": "uni",
+      "arm": "B",
+      "multiple": 64,
+      "width": 256,
+      "loss": 12.004532814025879,
+      "norm": 50.951480865478516,
+      "finite": true
+    },
+    {
+      "source": 13,
+      "codec": "uni",
+      "arm": "S",
+      "multiple": 8,
+      "width": 216,
+      "loss": 12.010392189025879,
+      "norm": 39.996788024902344,
+      "finite": true
+    },
+    {
+      "source": 13,
+      "codec": "uni",
+      "arm": "S",
+      "multiple": 32,
+      "width": 224,
+      "loss": 12.010392189025879,
+      "norm": 54.59415817260742,
+      "finite": true
+    },
+    {
+      "source": 13,
+      "codec": "uni",
+      "arm": "S",
+      "multiple": 64,
+      "width": 256,
+      "loss": 12.010392189025879,
+      "norm": 54.59415817260742,
+      "finite": true
+    },
+    {
+      "source": 13,
+      "codec": "uni",
+      "arm": "learned",
+      "multiple": 8,
+      "width": 216,
+      "loss": 11.994029998779297,
+      "norm": 34.23111343383789,
+      "finite": true
+    },
+    {
+      "source": 13,
+      "codec": "uni",
+      "arm": "learned",
+      "multiple": 32,
+      "width": 224,
+      "loss": 11.994029998779297,
+      "norm": 44.871185302734375,
+      "finite": true
+    },
+    {
+      "source": 13,
+      "codec": "uni",
+      "arm": "learned",
+      "multiple": 64,
+      "width": 256,
+      "loss": 11.994029998779297,
+      "norm": 46.05862045288086,
+      "finite": true
+    },
+    {
+      "source": 18,
+      "codec": "bpe",
+      "arm": "learned",
+      "multiple": 8,
+      "width": 264,
+      "loss": 11.876687049865723,
+      "norm": 52.01067352294922,
+      "finite": true
+    },
+    {
+      "source": 18,
+      "codec": "bpe",
+      "arm": "learned",
+      "multiple": 32,
+      "width": 288,
+      "loss": 11.876687049865723,
+      "norm": 69.17706298828125,
+      "finite": true
+    },
+    {
+      "source": 18,
+      "codec": "bpe",
+      "arm": "learned",
+      "multiple": 64,
+      "width": 320,
+      "loss": 11.876687049865723,
+      "norm": 71.28438568115234,
+      "finite": true
+    },
+    {
+      "source": 18,
+      "codec": "bpe",
+      "arm": "A",
+      "multiple": 8,
+      "width": 264,
+      "loss": 11.847183227539062,
+      "norm": 57.43559646606445,
+      "finite": true
+    },
+    {
+      "source": 18,
+      "codec": "bpe",
+      "arm": "A",
+      "multiple": 32,
+      "width": 288,
+      "loss": 11.847183227539062,
+      "norm": 78.93329620361328,
+      "finite": true
+    },
+    {
+      "source": 18,
+      "codec": "bpe",
+      "arm": "A",
+      "multiple": 64,
+      "width": 320,
+      "loss": 11.847183227539062,
+      "norm": 78.93329620361328,
+      "finite": true
+    },
+    {
+      "source": 18,
+      "codec": "uni",
+      "arm": "B",
+      "multiple": 8,
+      "width": 272,
+      "loss": 12.002506256103516,
+      "norm": 60.90066909790039,
+      "finite": true
+    },
+    {
+      "source": 18,
+      "codec": "uni",
+      "arm": "B",
+      "multiple": 32,
+      "width": 288,
+      "loss": 12.002506256103516,
+      "norm": 60.90066909790039,
+      "finite": true
+    },
+    {
+      "source": 18,
+      "codec": "uni",
+      "arm": "B",
+      "multiple": 64,
+      "width": 320,
+      "loss": 12.002506256103516,
+      "norm": 60.90066909790039,
+      "finite": true
+    },
+    {
+      "source": 18,
+      "codec": "uni",
+      "arm": "S",
+      "multiple": 8,
+      "width": 272,
+      "loss": 11.925413131713867,
+      "norm": 63.89542770385742,
+      "finite": true
+    },
+    {
+      "source": 18,
+      "codec": "uni",
+      "arm": "S",
+      "multiple": 32,
+      "width": 288,
+      "loss": 11.925413131713867,
+      "norm": 63.89542770385742,
+      "finite": true
+    },
+    {
+      "source": 18,
+      "codec": "uni",
+      "arm": "S",
+      "multiple": 64,
+      "width": 320,
+      "loss": 11.925413131713867,
+      "norm": 63.89542770385742,
+      "finite": true
+    },
+    {
+      "source": 18,
+      "codec": "uni",
+      "arm": "learned",
+      "multiple": 8,
+      "width": 272,
+      "loss": 12.012086868286133,
+      "norm": 54.69784164428711,
+      "finite": true
+    },
+    {
+      "source": 18,
+      "codec": "uni",
+      "arm": "learned",
+      "multiple": 32,
+      "width": 288,
+      "loss": 12.012086868286133,
+      "norm": 54.668399810791016,
+      "finite": true
+    },
+    {
+      "source": 18,
+      "codec": "uni",
+      "arm": "learned",
+      "multiple": 64,
+      "width": 320,
+      "loss": 12.012086868286133,
+      "norm": 56.3148307800293,
+      "finite": true
+    }
+  ]
+}

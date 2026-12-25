@@ -1,0 +1,71 @@
+{
+  "release": "Universal Dependencies r2.17",
+  "license": "CC BY-SA 4.0",
+  "sources": {
+    "zh": {
+      "source": "https://raw.githubusercontent.com/UniversalDependencies/UD_Chinese-GSD/e0d85a020182e264d6384be2a59c0f4879a1cc35/zh_gsd-ud-test.conllu",
+      "credits": "https://github.com/UniversalDependencies/UD_Chinese-GSD/blob/e0d85a020182e264d6384be2a59c0f4879a1cc35/README.md",
+      "license": "https://github.com/UniversalDependencies/UD_Chinese-GSD/blob/e0d85a020182e264d6384be2a59c0f4879a1cc35/LICENSE.txt",
+      "sha256": "ff01a3d01d62b623756396085e78bdaeefb7c2b7935a890dde5b18e92712d54f",
+      "counts": {
+        "blocks": 500,
+        "eligible": 500,
+        "selected": 300,
+        "selected_ranges": 0,
+        "selected_boundaries": 7070,
+        "selected_scalars": 11826
+      }
+    },
+    "ja": {
+      "source": "https://raw.githubusercontent.com/UniversalDependencies/UD_Japanese-GSD/0f221451aaee08fa03949888ab9d37d0c929299b/ja_gsd-ud-test.conllu",
+      "credits": "https://github.com/UniversalDependencies/UD_Japanese-GSD/blob/0f221451aaee08fa03949888ab9d37d0c929299b/README.md",
+      "license": "https://github.com/UniversalDependencies/UD_Japanese-GSD/blob/0f221451aaee08fa03949888ab9d37d0c929299b/LICENSE.txt",
+      "sha256": "c65d2e7473493cfb3b918638885a4059aa1ffe6848fbe7fae39cd4f9a6fa03e7",
+      "counts": {
+        "blocks": 543,
+        "eligible": 543,
+        "selected": 300,
+        "selected_ranges": 0,
+        "selected_boundaries": 7079,
+        "selected_scalars": 12077
+      }
+    },
+    "en": {
+      "source": "https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/c5baffde1e106bcd828c520109eb905bfc3ac06f/en_ewt-ud-test.conllu",
+      "credits": "https://github.com/UniversalDependencies/UD_English-EWT/blob/c5baffde1e106bcd828c520109eb905bfc3ac06f/README.md",
+      "license": "https://github.com/UniversalDependencies/UD_English-EWT/blob/c5baffde1e106bcd828c520109eb905bfc3ac06f/LICENSE.txt",
+      "sha256": "b837531faddd54f5c89cf5259cfe5306b075556a9ff19b2271393df29c6b02f8",
+      "counts": {
+        "blocks": 2077,
+        "no_internal_boundary": 151,
+        "duplicate_text": 53,
+        "mismatched_text": 1,
+        "eligible": 1872,
+        "selected": 300,
+        "selected_ranges": 48,
+        "selected_boundaries": 5983,
+        "selected_scalars": 17118
+      }
+    },
+    "fr": {
+      "source": "https://raw.githubusercontent.com/UniversalDependencies/UD_French-GSD/b40dc639c6eff162075d1e576d59fa8506c5a402/fr_gsd-ud-test.conllu",
+      "credits": "https://github.com/UniversalDependencies/UD_French-GSD/blob/b40dc639c6eff162075d1e576d59fa8506c5a402/README.md",
+      "license": "https://github.com/UniversalDependencies/UD_French-GSD/blob/b40dc639c6eff162075d1e576d59fa8506c5a402/LICENSE.txt",
+      "sha256": "a75470b1faa49e39c38a85e68bdb444fcd82a08b1600e58975b7ee52091ff8df",
+      "counts": {
+        "blocks": 416,
+        "eligible": 416,
+        "selected": 300,
+        "selected_ranges": 204,
+        "selected_boundaries": 12403,
+        "selected_scalars": 35588
+      }
+    }
+  },
+  "selection": "Per treebank, exact # text with at least two surface tokens. Deduplicate exact text within each language in file order. Keep up to 300 lowest SHA-256(lang:sent_id).",
+  "alignment": "Use surface FORM for ranges, skipping component rows and empty nodes. SpaceAfter=No joins forms, otherwise insert one ASCII space. Reject discrepancies without normalization. Offsets count Unicode scalars from zero. Adjacent tokens share one boundary, separated tokens contribute both edges around whitespace. Sentence ends excluded.",
+  "limitations": "Chinese-GSD uses traditional Chinese. Different treebank conventions, punctuation, ranges and whitespace affect the scores. Unusual spacing may be underrepresented by exact reconstruction. Surface boundaries are not a gold semantic segmentation. Public test data may overlap other web sources.",
+  "script": "77f107276dc94591ff880261a6cbc9d21a3ede3a69ac1c610f4c074b69371de0",
+  "sha256": "ecebd0d753b31bf05aa464014beab70e954a9c757c87ea9b175ebcb7f85a0920",
+  "n": 1200
+}

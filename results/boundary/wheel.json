@@ -1,0 +1,23 @@
+{
+  "file": "senlin_tokenizer-0.3.0-py3-none-any.whl",
+  "sha256": "7e328b5b87ef4706177d40f40f1f954ad3a03e25759738aaa5ea3d494adbe7d1",
+  "bytes": 1113973,
+  "assets": [
+    "senlin_tokenizer/__init__.py",
+    "senlin_tokenizer/__main__.py",
+    "senlin_tokenizer/pieces.json",
+    "senlin_tokenizer/tokenizer.py"
+  ],
+  "script": "8136b4a34adfbe8cb1fa41fbcaf4ded34b8a52a358aa23a4147a9ebc5bf37baa",
+  "release": "senlin-tokenizer 0.3.0",
+  "runtime_dependencies": [],
+  "cli_roundtrip": true,
+  "valid_scalars": 1112064,
+  "direct": 71488,
+  "assigned_bmp": 55634,
+  "pieces": 127620,
+  "panels": {
+    "n": 33488,
+    "id_digest": "a65d6e299a6c24414fe5742f68b300925364b5f7aa68f6f073eb9e7e9671909e"
+  }
+}

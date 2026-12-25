@@ -1,0 +1,51 @@
+{
+  "script_sha256": "9a3727aa86db47d592bd61d785b36401055785f8c20421270e555492c43bdc45",
+  "vocab_sha256": "9eaecb9770d8bf738111107c27871c1f128d53c142a1b1cb20f56280b5209b94",
+  "data_sha256": "972e1ecf560b9c5e5565b4d1eba59d0dae21722e8fc7ebd023e27c2bf94a6c7e",
+  "policy": "First 2400 training rows. Count text ID occurrences only. Each BPE piece must decode to complete UTF-8 independently, contain 2..8 Unicode scalars and have a direct BPE row for every scalar. The first failed check determines the exclusion. Single scalars retain their identity with zero residual gain.",
+  "inventory": {
+    "n": 129732,
+    "active_pct": 85.3675,
+    "active": 110749,
+    "single": 7145,
+    "incomplete_utf8": 1749,
+    "over_eight": 9827,
+    "missing_direct_id": 262
+  },
+  "all": {
+    "n": 277638,
+    "active_pct": 63.438,
+    "active": 176128,
+    "single": 82705,
+    "incomplete_utf8": 381,
+    "over_eight": 18384,
+    "missing_direct_id": 40
+  },
+  "zh": {
+    "n": 91170,
+    "active_pct": 49.6347,
+    "active": 45252,
+    "single": 45274,
+    "incomplete_utf8": 340,
+    "over_eight": 264,
+    "missing_direct_id": 40
+  },
+  "en": {
+    "n": 91039,
+    "active_pct": 75.5259,
+    "active": 68758,
+    "single": 12626,
+    "incomplete_utf8": 19,
+    "over_eight": 9636,
+    "missing_direct_id": 0
+  },
+  "code": {
+    "n": 95429,
+    "active_pct": 65.0934,
+    "active": 62118,
+    "single": 24805,
+    "incomplete_utf8": 22,
+    "over_eight": 8484,
+    "missing_direct_id": 0
+  }
+}
